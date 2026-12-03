@@ -1,0 +1,2314 @@
+[
+  {
+    "id": "ins-easy-01",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What Latin phrase describes the principle that unsecured creditors share rateably in an insolvent estate?",
+    "answer": "Pari passu",
+    "explanation": "Pari passu distribution is the cornerstone of insolvency; the 2026 bulletins repeatedly apply it, e.g. Fletcher v Desai [2026] EWHC 728 (Ch)."
+  },
+  {
+    "id": "ins-easy-02",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which statute is the principal source of corporate and personal insolvency law in England and Wales?",
+    "answer": "The Insolvency Act 1986",
+    "explanation": "The IA 1986, supplemented by the Insolvency (England and Wales) Rules 2016, is the core legislation cited throughout the bulletins."
+  },
+  {
+    "id": "ins-easy-03",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What is the minimum debt required for a creditor's winding-up petition based on a statutory demand?",
+    "answer": "£750",
+    "explanation": "Section 123 IA 1986 sets the £750 threshold, referred to in Estateducation Ltd v The BSS Group Ltd [2026] EWHC 1473 (Ch)."
+  },
+  {
+    "id": "ins-easy-04",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What is the minimum debt for a creditor's bankruptcy petition in England and Wales?",
+    "answer": "£5,000",
+    "explanation": "The bankruptcy level under s.267 IA 1986 has been £5,000 since October 2015."
+  },
+  {
+    "id": "ins-easy-05",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does CVL stand for?",
+    "answer": "Creditors' voluntary liquidation",
+    "explanation": "CVLs made up around 74–78% of company insolvencies in the 2026 monthly statistics reported in the bulletins."
+  },
+  {
+    "id": "ins-easy-06",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does MVL stand for?",
+    "answer": "Members' voluntary liquidation",
+    "explanation": "A solvent liquidation supported by a statutory declaration of solvency under s.89 IA 1986."
+  },
+  {
+    "id": "ins-easy-07",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does CVA stand for?",
+    "answer": "Company voluntary arrangement",
+    "explanation": "A Part I IA 1986 compromise; see City of London v Robinson Webster (Holdings) Ltd [2026] EWHC 151 (Admin) on CVAs and business rates."
+  },
+  {
+    "id": "ins-easy-08",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does IVA stand for?",
+    "answer": "Individual voluntary arrangement",
+    "explanation": "A Part VIII IA 1986 arrangement; 71,855 IVAs were registered in 2025 according to the March 2026 bulletin."
+  },
+  {
+    "id": "ins-easy-09",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does DRO stand for?",
+    "answer": "Debt relief order",
+    "explanation": "DROs hit a record monthly high in March 2026 (4,523), per the April 2026 bulletin."
+  },
+  {
+    "id": "ins-easy-10",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Who acts as first liquidator in a compulsory winding up or first trustee in bankruptcy?",
+    "answer": "The Official Receiver",
+    "explanation": "The OR takes office automatically, e.g. in Re PPE Medpro Ltd (in Administration), where the company was placed into compulsory liquidation under the OR."
+  },
+  {
+    "id": "ins-easy-11",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Schedule to the Insolvency Act 1986 governs administration?",
+    "answer": "Schedule B1",
+    "explanation": "Schedule B1 is cited throughout the administration sections of the bulletins (e.g. paras 55, 63, 76–84)."
+  },
+  {
+    "id": "ins-easy-12",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Part of the Companies Act 2006 governs restructuring plans?",
+    "answer": "Part 26A",
+    "explanation": "Introduced by CIGA 2020; the bulletins cover numerous Part 26A plans in 2026 (Waldorf, Poundstretcher, TG Jones, NFE)."
+  },
+  {
+    "id": "ins-easy-13",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Part of the Companies Act 2006 governs schemes of arrangement?",
+    "answer": "Part 26",
+    "explanation": "E.g. Re Deutsche Glasfaser Group GmbH and the Schleich (SCUR-Alpha 1092 GmbH) scheme in 2026."
+  },
+  {
+    "id": "ins-easy-14",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 deals with wrongful trading?",
+    "answer": "Section 214",
+    "explanation": "Section 214 imposes liability on directors who continue trading when there is no reasonable prospect of avoiding insolvent liquidation or administration."
+  },
+  {
+    "id": "ins-easy-15",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 deals with fraudulent trading?",
+    "answer": "Section 213",
+    "explanation": "Applied in SQN Global Ltd v Hughes [2026] EWHC 2056 (Ch)."
+  },
+  {
+    "id": "ins-easy-16",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 covers transactions at an undervalue by a company?",
+    "answer": "Section 238",
+    "explanation": "See TAQA Bratani Ltd v Fujairah Oil & Gas UK LLC and Manolete Partners Plc v Smith [2026] EWHC 1046 (Ch)."
+  },
+  {
+    "id": "ins-easy-17",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 covers preferences by a company?",
+    "answer": "Section 239",
+    "explanation": "A preference puts a creditor in a better position than on insolvent liquidation and requires a desire to prefer."
+  },
+  {
+    "id": "ins-easy-18",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 deals with transactions defrauding creditors?",
+    "answer": "Section 423",
+    "explanation": "A recurring 2026 theme following El-Husseiny v Invest Bank; see Importers Service Corp v Aliotta [2026] EWHC 533 (Ch)."
+  },
+  {
+    "id": "ins-easy-19",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 provides the summary remedy for misfeasance?",
+    "answer": "Section 212",
+    "explanation": "Applied in Fox v Ahmad [2026] EWHC 2969 (Ch) and Barriball v Jackson [2026] EWHC 1135 (Ch)."
+  },
+  {
+    "id": "ins-easy-20",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "After how long is a bankrupt usually automatically discharged?",
+    "answer": "One year",
+    "explanation": "Under s.279 IA 1986, unless discharge is suspended, as in Hardman v Golding [2026] EWHC 2059 (Ch)."
+  },
+  {
+    "id": "ins-easy-21",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which insolvency procedure requires the directors to make a statutory declaration of solvency?",
+    "answer": "Members' voluntary liquidation",
+    "explanation": "Section 89 IA 1986; see Cray v Greenbank Technology Ltd [2026] EWHC 1466 (Ch)."
+  },
+  {
+    "id": "ins-easy-22",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Within what maximum period must a declaration of solvency state that debts will be paid in full?",
+    "answer": "12 months",
+    "explanation": "HMRC's 2026 Novalpina guidance stresses that the 12-month MVL period is a strict deadline."
+  },
+  {
+    "id": "ins-easy-23",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What is a \"pre-pack\" in UK insolvency?",
+    "answer": "A sale of a business negotiated before an administrator's appointment and completed on or shortly after it",
+    "explanation": "Many 2026 market news items (e.g. Frasers buying Harvey Nichols) were pre-pack administrations."
+  },
+  {
+    "id": "ins-easy-24",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which creditor regained secondary preferential status for certain taxes from 1 December 2020?",
+    "answer": "HMRC",
+    "explanation": "Crown preference returned for VAT, PAYE and NICs deducted from employees; HMRC featured heavily as a creditor in Waldorf and Petrofac."
+  },
+  {
+    "id": "ins-easy-25",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Act governs director disqualification in the UK?",
+    "answer": "The Company Directors Disqualification Act 1986",
+    "explanation": "Applied in Secretary of State v James [2026] EWHC 721 (Ch) and the Greensill proceedings."
+  },
+  {
+    "id": "ins-easy-26",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Which February 2026 Supreme Court case held that no limitation period applies to unfair prejudice petitions?",
+    "answer": "THG Plc v Zedra Trust Company (Jersey) Ltd",
+    "explanation": "Decided 25 February 2026, reversing the 2024 Court of Appeal (March 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-27",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Companies Act 2006 provides for unfair prejudice petitions?",
+    "answer": "Section 994",
+    "explanation": "See THG v Zedra and Taylor v Taylor [2026] EWHC 106 (Ch)."
+  },
+  {
+    "id": "ins-easy-28",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "In Drelle v Servis-Terminal LLC [2026] UKSC 29, which country's court gave the underlying judgment?",
+    "answer": "Russia",
+    "explanation": "The petition was founded on a Russian judgment for RUB 2 billion (August 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-29",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which discount retailer's restructuring plan was sanctioned on 12 June 2026, compromising 298 leases?",
+    "answer": "Poundstretcher",
+    "explanation": "Re Poundstretcher Ltd [2026] EWHC 1438 (Ch) (May/June 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-30",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What was the Chancery Division replaced with in October 2026?",
+    "answer": "The Business and Property Division",
+    "explanation": "Announced on 2 June 2026; CE-File changes followed from October 2026."
+  },
+  {
+    "id": "ins-easy-31",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Who was appointed as the next President of the UK Supreme Court, according to the 2026 bulletins?",
+    "answer": "Lord Briggs",
+    "explanation": "Reported in the September 2026 bulletin."
+  },
+  {
+    "id": "ins-easy-32",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which Lord Justice was elevated to the Supreme Court in 2026?",
+    "answer": "Lord Justice Snowden",
+    "explanation": "Reported in the May/June 2026 bulletin news section."
+  },
+  {
+    "id": "ins-easy-33",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Who was appointed R3 President in 2026?",
+    "answer": "Sonia Jordan",
+    "explanation": "Reported in the May/June 2026 bulletin news section."
+  },
+  {
+    "id": "ins-easy-34",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "To what figure was the London Insolvency District threshold for presenting bankruptcy petitions (r.10.11) raised?",
+    "answer": "£500,000",
+    "explanation": "Raised from £50,000 by the Insolvency (England and Wales) (Amendment) Rules 2026 (July 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-35",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Act, in force from 2 December 2025, confirmed that digital assets can attract property rights?",
+    "answer": "The Property (Digital Assets etc) Act 2025",
+    "explanation": "Flagged as a 2026 theme in the January 2026 bulletin."
+  },
+  {
+    "id": "ins-easy-36",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which Act introduced Companies House identity verification for directors?",
+    "answer": "The Economic Crime and Corporate Transparency Act 2023",
+    "explanation": "The first convictions of directors for failing to verify were secured on 16 September 2026 (September 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-37",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Waldorf Production UK Plc's second restructuring plan facilitated a sale to which company?",
+    "answer": "Harbour Energy plc",
+    "explanation": "A US$205m sale (March 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-38",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Who was the sole dissenting creditor crammed down in Waldorf's second restructuring plan?",
+    "answer": "HMRC",
+    "explanation": "Re Waldorf Production UK Plc [2026] EWHC 1014 (Ch)."
+  },
+  {
+    "id": "ins-easy-39",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "For how many years was Lex Greensill disqualified as a director?",
+    "answer": "Nine years",
+    "explanation": "Via a disqualification undertaking taking effect on 23 June 2026 (May/June 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-40",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Under the proposed Small Business Protections (Late Payments) Bill, what is the maximum payment term?",
+    "answer": "60 days",
+    "explanation": "Announced in the King's Speech 2026 (May/June 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-41",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What does COMI stand for?",
+    "answer": "Centre of main interests",
+    "explanation": "The key jurisdictional concept in cross-border insolvency under the EU Regulation and the Model Law."
+  },
+  {
+    "id": "ins-easy-42",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which UK regulations implemented the UNCITRAL Model Law on Cross-Border Insolvency?",
+    "answer": "The Cross-Border Insolvency Regulations 2006",
+    "explanation": "Applied in Re Shahzad (No 2) [2026] EWHC 1014 (Ch) and Re Ho Wan Kwok."
+  },
+  {
+    "id": "ins-easy-43",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which section of the Insolvency Act 1986 provides for co-operation between UK courts and those of relevant countries?",
+    "answer": "Section 426",
+    "explanation": "Used to assist Jersey provisional liquidators in Re RTI Ltd [2025] EWHC 3409 (Ch)."
+  },
+  {
+    "id": "ins-easy-44",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What standalone moratorium for companies was introduced by CIGA 2020?",
+    "answer": "The Part A1 moratorium",
+    "explanation": "Rarely used: only 86 moratoriums between 2020 and October 2026 (November 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-45",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In restructuring plans, what is the \"relevant alternative\"?",
+    "answer": "What would be most likely to occur if the plan were not sanctioned",
+    "explanation": "Central to the \"no worse off\" test under s.901G CA 2006, as in Waldorf and Poundstretcher."
+  },
+  {
+    "id": "ins-easy-46",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to the November 2026 bulletin, how many restructuring plans had been registered between 2020 and October 2026?",
+    "answer": "64",
+    "explanation": "Taken from the October 2026 company insolvency statistics."
+  },
+  {
+    "id": "ins-easy-47",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "How many days does a company have to comply with a statutory demand before it is deemed unable to pay its debts?",
+    "answer": "21 days",
+    "explanation": "Section 123(1)(a) IA 1986."
+  },
+  {
+    "id": "ins-easy-48",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which tribunal decided Chaudhry v Paperchase Products Ltd [2025] EAT 181?",
+    "answer": "The Employment Appeal Tribunal",
+    "explanation": "It urged administrators to consent to unfair dismissal claims pursued for basic awards (January 2026 bulletin)."
+  },
+  {
+    "id": "ins-easy-49",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "Which type of insolvency procedure accounts for the largest share of company insolvencies in England and Wales?",
+    "answer": "Creditors' voluntary liquidation",
+    "explanation": "CVLs were about 74–78% of company insolvencies throughout the 2026 statistics."
+  },
+  {
+    "id": "ins-easy-50",
+    "difficulty": "Easy",
+    "category": "Insolvency",
+    "question": "What is the name of the Insolvency Service's newsletter for insolvency practitioners?",
+    "answer": "Dear IP",
+    "explanation": "Issue 171 announced amended RP14 declarations and the 2026 Amendment Rules (July 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-01",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Drelle, the Supreme Court held that an unrecognised foreign money judgment is a \"debt\" for the purposes of which section of the Insolvency Act 1986?",
+    "answer": "Section 267",
+    "explanation": "A bankruptcy petition may be founded on it without prior recognition or registration (August 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-02",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Which common law principle did the Supreme Court rely on in Drelle?",
+    "answer": "The obligation principle",
+    "explanation": "A final foreign money judgment creates an immediate obligation to pay that is enforceable by action in England."
+  },
+  {
+    "id": "ins-medium-03",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "On remittal in Servis-Terminal v Drelle [2026] EWCA Civ 1390, what test applies where a foreign judgment debt is alleged to have been obtained by fraud?",
+    "answer": "Whether there is a genuine and substantial dispute",
+    "explanation": "No heightened standard or \"cogent evidence\" threshold applies (November 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-04",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Matthews v BSN (SW) Property Ltd [2026] EWCA Civ 1442, which type of guarantee cannot found a bankruptcy petition?",
+    "answer": "A \"see to it\" guarantee",
+    "explanation": "It sounds in damages rather than a liquidated debt, so the bankruptcy order should never have been made."
+  },
+  {
+    "id": "ins-medium-05",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Re Argo Blockchain Plc restructuring plan, why was one class treated as dissenting?",
+    "answer": "No valid meeting was held because only the chair attended, voting as proxy",
+    "explanation": "The court reaffirmed the Altitude approach to what constitutes a \"meeting\"."
+  },
+  {
+    "id": "ins-medium-06",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which judge sanctioned Waldorf's second restructuring plan?",
+    "answer": "Michael Green J",
+    "explanation": "Re Waldorf Production UK Plc [2026] EWHC 1014 (Ch) (May/June 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-07",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Waldorf (No 2), were the purchaser's anticipated tax losses relevant to the no-worse-off test? Yes or No?",
+    "answer": "No; they were relevant only to the discretionary fairness assessment",
+    "explanation": "They were not existing rights being compromised by the plan."
+  },
+  {
+    "id": "ins-medium-08",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "By reference to what percentage of their estimated administration recoveries were Poundstretcher's landlords compensated?",
+    "answer": "175%",
+    "explanation": "Per FRP's Allocation of Benefits Report; the court found them \"no worse off\"."
+  },
+  {
+    "id": "ins-medium-09",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Following TAQA Bratani v Fujairah, can transactions be treated as a single s.238 transaction merely because they are connected?",
+    "answer": "No",
+    "explanation": "A mere connection is not enough under either s.238 or s.423; a purposive approach applies."
+  },
+  {
+    "id": "ins-medium-10",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In HMRC v Purity Ltd, must HMRC show that the promoted scheme does not work in order to petition under s.85 Finance Act 2022?",
+    "answer": "No",
+    "explanation": "Section 85 covers a range of circumstances, not just ineffective arrangements; the petition was granted."
+  },
+  {
+    "id": "ins-medium-11",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Cray v Greenbank Technology, what was the fatal defect in the MVL?",
+    "answer": "The declaration of solvency was made before a person not authorised to administer oaths",
+    "explanation": "The defect was fundamental and could not be waived under r.12.64 IR 2016; the court stayed the resulting CVL."
+  },
+  {
+    "id": "ins-medium-12",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "According to Wonop ApS v Jagger [2026] EWHC 362 (Ch), what is the operative act that ends an administration under para 84(4) of Schedule B1?",
+    "answer": "Registration of the notice",
+    "explanation": "Chief ICCJ Briggs held that the statutory consequences follow automatically on registration."
+  },
+  {
+    "id": "ins-medium-13",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Re CDI Realisations Ltd, at what point is the need for preferential creditors' consent to an extension of the admin assessed?",
+    "answer": "When the consent for the extension is sought",
+    "explanation": "Farnhill J, 18 December 2025, applying Pindar Scarborough by analogy."
+  },
+  {
+    "id": "ins-medium-14",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Under which paragraph of Schedule B1 does an administration end automatically after one year?",
+    "answer": "Paragraph 76",
+    "explanation": "Extensions may be granted by the court or with creditor consent under para 76(2); see CDI Realisations."
+  },
+  {
+    "id": "ins-medium-15",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Perhar v Freestone, which paragraph of Schedule B1 was relied on to allege an improper motive for the administration?",
+    "answer": "Paragraph 81",
+    "explanation": "The challenge failed because the lender acted to protect its financial position."
+  },
+  {
+    "id": "ins-medium-16",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Nicholson v Insolvency Practitioners Association, how do recognised professional bodies hold IP bonds?",
+    "answer": "On bare trust for insolvent estates",
+    "explanation": "Successor office-holders can therefore require a transfer of bond claim rights (April 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-17",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Nicholson v IPA, the court confirmed that s.234(2) IA 1986 extends to what kind of property?",
+    "answer": "Intangible property",
+    "explanation": "A person holding claim rights on trust can be compelled to transfer them to an office-holder."
+  },
+  {
+    "id": "ins-medium-18",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Fletcher v Desai, from when does a vesting order under s.342(1) IA 1986 take effect?",
+    "answer": "From the date of the order; it is not retrospective",
+    "explanation": "The charging order holder was therefore not a secured creditor."
+  },
+  {
+    "id": "ins-medium-19",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Why was creditors' approval of the IVA revoked in Scio-Fund v Merchant [2026] EWHC 815 (Ch)?",
+    "answer": "Undisclosed standstill agreements treated creditors differently, a material irregularity",
+    "explanation": "This offended transparency, good faith and pari passu (s.262 IA 1986)."
+  },
+  {
+    "id": "ins-medium-20",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Saxon Woods Investments Ltd v Costa [2026] UKSC 21, what does a director commit by covertly pursuing a strategy contrary to the board's decision?",
+    "answer": "A breach of the duty of good faith under s.172(1) CA 2006",
+    "explanation": "That is so even if he genuinely believes his approach is better (May/June 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-21",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In SoS v Greensill, must the Secretary of State prove a causal link between the director's conduct and the company's insolvency under s.6 CDDA?",
+    "answer": "No",
+    "explanation": "HHJ Trower held such a requirement would distort the scheme of the legislation."
+  },
+  {
+    "id": "ins-medium-22",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Hinton v Stobinski [2026] EWHC 2386 (Ch), can a simple overdrawn director's loan account debt claim be brought through s.212?",
+    "answer": "No",
+    "explanation": "It is not misfeasance or breach of duty within s.212 (following In re ETIC), although the director was liable on other grounds."
+  },
+  {
+    "id": "ins-medium-23",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Next Generation Holdings v Finch [2026] EWCA Civ 1015, is causing a company to trade while insolvent a breach of s.172(1) in itself?",
+    "answer": "No",
+    "explanation": "The breaches gave the opportunity for, but did not legally cause, the trading losses."
+  },
+  {
+    "id": "ins-medium-24",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Lyons v Bridging Finance, on what basis did the court have bankruptcy jurisdiction over the foreign debtor?",
+    "answer": "He had carried on business in England and Wales (the Hamilton Terrace property) in the previous three years",
+    "explanation": "Section 265(2)(b)(ii) IA 1986."
+  },
+  {
+    "id": "ins-medium-25",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which case sets the test for exercising the discretion to wind up or bankrupt a foreign debtor with a sufficient connection to England?",
+    "answer": "Re Latreefers",
+    "explanation": "Applied in Lyons v Bridging Finance [2026] EWHC 1388 (Ch)."
+  },
+  {
+    "id": "ins-medium-26",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "According to Cliff v Axford [2026] EWHC 1417 (Comm), in whom does a pre-bankruptcy professional negligence claim vest?",
+    "answer": "The trustee in bankruptcy",
+    "explanation": "Under s.306 IA 1986, absent an assignment back to the bankrupt."
+  },
+  {
+    "id": "ins-medium-27",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which authority was followed in holding that a bankrupt's cause of action to set aside a judgment for fraud vests in the trustee?",
+    "answer": "Heath v Tang",
+    "explanation": "Carter v Davies [2026] EWHC 2467 (Ch)."
+  },
+  {
+    "id": "ins-medium-28",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which authority holds that a trustee's proper costs should normally be provided for before a bankruptcy is annulled?",
+    "answer": "Oraki v Dean & Dean",
+    "explanation": "Applied in Ahmed v Trustees in Bankruptcy of Robina Ahmed [2026] EWCA Civ 1365."
+  },
+  {
+    "id": "ins-medium-29",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which case establishes that a winding-up petition will be restrained where a genuine cross-claim equals or exceeds the debt?",
+    "answer": "Re Bayoil",
+    "explanation": "Applied in Amber Construction Services Ltd v Ilyrian Construction Ltd [2026] EWHC 2603 (BP)."
+  },
+  {
+    "id": "ins-medium-30",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Smartestenergy v Odeon Arcade [2026] EWCA Civ 1412, for multi-let premises, with whom is the deemed electricity supply contract made?",
+    "answer": "The occupiers",
+    "explanation": "Not the landlord; this limits suppliers' use of winding-up petitions against owners."
+  },
+  {
+    "id": "ins-medium-31",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In English v SoS for Business and Trade, the r.22.7 exception to the s.216 \"soundalike\" prohibition applies only to what?",
+    "answer": "Incorporated companies",
+    "explanation": "It cannot extend to unincorporated businesses, so the conviction was upheld."
+  },
+  {
+    "id": "ins-medium-32",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Reid-Roberts v Lin, which provision were the WhatsApp messages held not to satisfy?",
+    "answer": "Section 53(1) of the Law of Property Act 1925",
+    "explanation": "They did not meet the writing requirements for disposing of a beneficial interest."
+  },
+  {
+    "id": "ins-medium-33",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Reid-Roberts v Lin, to roughly what period was the deferment of sale reduced on appeal?",
+    "answer": "About 18 months",
+    "explanation": "Down from over eight years; exceptional circumstances existed under s.335A(3) IA 1986."
+  },
+  {
+    "id": "ins-medium-34",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "For how long was Spencer Golding's discharge from bankruptcy suspended in Hardman v Golding?",
+    "answer": "Indefinitely",
+    "explanation": "Until the trustees confirm his compliance, because of his total non-cooperation."
+  },
+  {
+    "id": "ins-medium-35",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Spencer Golding was one of the fraudsters behind which Ponzi scheme?",
+    "answer": "London Capital & Finance Plc",
+    "explanation": "About 11,600 bondholders lost about £237 million (August 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-36",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Nilsson v Jones [2026] EWHC 319 (Ch), on what grounds was the adjudicator's bankruptcy order annulled?",
+    "answer": "Discretionary grounds",
+    "explanation": "The domicile challenge failed, but the court would not have made the order given the lack of English assets."
+  },
+  {
+    "id": "ins-medium-37",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Deutsche Glasfaser, how many class meetings did the court order?",
+    "answer": "A single class meeting",
+    "explanation": "Consent fees of 0.5% and backstop fees of 3% did not fracture the class."
+  },
+  {
+    "id": "ins-medium-38",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "What was the relevant alternative in the NFE Global Holdings restructuring plans?",
+    "answer": "A US Chapter 11 bankruptcy",
+    "explanation": "Creditors expected a US$1.44bn uplift over Chapter 11 (\"good\" forum shopping)."
+  },
+  {
+    "id": "ins-medium-42",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "What did the court order in Kession Capital after creditors rejected the administrators' proposals?",
+    "answer": "Compulsory winding up",
+    "explanation": "It refused to allow administration to be used as a holding tool pending a Supreme Court appeal."
+  },
+  {
+    "id": "ins-medium-43",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "What was the outcome for PPE Medpro Ltd after creditors rejected the administrators' proposals?",
+    "answer": "The administrators were discharged and the company was compulsorily wound up",
+    "explanation": "The DHSC's views as majority creditor carried considerable weight."
+  },
+  {
+    "id": "ins-medium-44",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Amber Bridging v Market Financial Solutions, what normally guides the court in a contested choice of administrators?",
+    "answer": "The wishes of the majority of creditors by value",
+    "explanation": "They are balanced against independence and creditors' interests generally."
+  },
+  {
+    "id": "ins-medium-45",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "On what ground did the debtor in Re Shahzad (No 2) challenge recognition of the Danish proceedings?",
+    "answer": "Public policy, namely the revenue rule",
+    "explanation": "It failed because the proceedings were collective, with many non-revenue creditors."
+  },
+  {
+    "id": "ins-medium-49",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "What change does the Corporate Civil Enforcement Reforms consultation propose for transactions at an undervalue with connected parties?",
+    "answer": "Reversing the burden of proof",
+    "explanation": "The connected person would have to show the transaction was not a TUV (April 2026 bulletin)."
+  },
+  {
+    "id": "ins-medium-50",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "What test is proposed to replace \"grossly exorbitant\" for extortionate credit transactions?",
+    "answer": "\"Commercially disproportionate\" (or similar)",
+    "explanation": "Part of the 2026 Corporate Civil Enforcement Reforms consultation."
+  },
+  {
+    "id": "ins-hard-01",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In THG v Zedra, which approaches to limitation did the majority (obiter) say were wrongly applied in earlier insolvency cases?",
+    "answer": "The \"wider Collin view\" and the \"look and see\" approach",
+    "explanation": "This casts doubt on limitation analysis in s.423, s.213/214 and TUV/preference claims."
+  },
+  {
+    "id": "ins-hard-02",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Name any of the three insolvency limitation authorities the Zedra majority commented on?",
+    "answer": "Hill v Spread Trustees, Farmizer and Priory Garage (Walthamstow)",
+    "explanation": "They were not overruled, but uncertainty has been introduced (March 2026 bulletin)."
+  },
+  {
+    "id": "ins-hard-03",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Which sections of the Limitation Act 1980 did Zedra hold do not apply to s.994 petitions?",
+    "answer": "Sections 8 and 9",
+    "explanation": "No limitation period applies at all to unfair prejudice petitions."
+  },
+  {
+    "id": "ins-hard-06",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which Court of Appeal \"trilogy\" remains authority on fairness in restructuring plans following Waldorf's withdrawn leapfrog appeal?",
+    "answer": "Adler, Petrofac and Thames Water",
+    "explanation": "The Supreme Court hearing listed for February 2026 did not proceed."
+  },
+  {
+    "id": "ins-hard-09",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Undritz v D'Amico Tankers, how was a German insolvency practitioner treated for security for costs purposes?",
+    "answer": "As a \"company or other body\" under CPR r.25.27(b)(ii)",
+    "explanation": "The English equivalent claim would be brought in the company's name."
+  },
+  {
+    "id": "ins-hard-10",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Hall v HMRC [2026] UKFTT 124 (TC), how was a Joint and Several Liability Notice characterised?",
+    "answer": "As a criminal charge for the purposes of Article 6 ECHR",
+    "explanation": "So the individual was entitled to the presumption of innocence."
+  },
+  {
+    "id": "ins-hard-11",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which statutory provision introduced JSLNs?",
+    "answer": "Section 100 of (and Schedule 13 to) the Finance Act 2020",
+    "explanation": "Hall was reportedly the first case directly on s.100."
+  },
+  {
+    "id": "ins-hard-12",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Duma v HMRC, why were security notices for pre-existing PAYE/NIC liabilities set aside?",
+    "answer": "They were an inappropriate attempt to jump the creditor queue",
+    "explanation": "Insolvency law would not give such a remedy, and the company was in liquidation."
+  },
+  {
+    "id": "ins-hard-15",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which Supreme Court case found that s.212 IA 1986 does not reach shadow directors, prompting proposed reform?",
+    "answer": "Revenue and Customs Commissioners v Holland (Re Paycheck Services 3 Ltd) [2010] UKSC 51",
+    "explanation": "The 2026 consultation proposes that s.212 refer expressly to shadow directors."
+  },
+  {
+    "id": "ins-hard-16",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Under BTI v Sequana, when is the creditor duty engaged?",
+    "answer": "When the company is insolvent or bordering on insolvency, or insolvent liquidation or administration is probable",
+    "explanation": "Applied in the Pettigrew disqualification ([2026] CSOH 77) and Fox v Ahmad."
+  },
+  {
+    "id": "ins-hard-18",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "What is the maximum period of disqualification under the CDDA 1986?",
+    "answer": "15 years",
+    "explanation": "The Sevenoaks top bracket (over 10 years) is reserved for particularly serious cases."
+  },
+  {
+    "id": "ins-hard-19",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Segulah v Signifier, what threshold applies to a creditor with a disputed debt seeking an administration order?",
+    "answer": "A serious issue to be tried (consistent with the good arguable case test)",
+    "explanation": "ICCJ Burton, [2026] EWHC 313 (Ch)."
+  },
+  {
+    "id": "ins-hard-21",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Why was the Stacks Living case significant this year?",
+    "answer": "Section 183(2)(c) IA 1986 - the exception to the parri passu principle",
+    "explanation": "The court's discretion to let an execution creditor keep the benefit."
+  },
+  {
+    "id": "ins-hard-22",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "According to Fletcher v Desai, can an insolvent s.423 application grant relief to a single victim in breach of pari passu?",
+    "answer": "No",
+    "explanation": "Relief must not breach the statutory distribution rules."
+  },
+  {
+    "id": "ins-hard-23",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Lanigan v Hyslop (Styles & Wood), why did former directors lack standing under s.168(5)?",
+    "answer": "They applied as defendants to the assigned claims, a collateral interest, not as creditors",
+    "explanation": "Their aim was to defeat the claims, not to protect the creditor class."
+  },
+  {
+    "id": "ins-hard-24",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Sriram v Trustee in Bankruptcy, which case was followed in placing the burden on the person asserting a beneficial interest against the legal title?",
+    "answer": "Stack v Dowden [2007] UKHL 17",
+    "explanation": "Security for costs of £500,000 was upheld against the India-resident applicant."
+  },
+  {
+    "id": "ins-hard-25",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In Liberty Leasing v Palmer, which principles made 3% monthly compound interest out of proportion?",
+    "answer": "Makdessi v ParkingEye (the penalty rule)",
+    "explanation": "About £22.4m of proofs were reversed under r.15.35 IR 2016."
+  },
+  {
+    "id": "ins-hard-26",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "Under which rule did Liberty Leasing challenge the Official Receiver's admission of proofs?",
+    "answer": "Rule 15.35 IR 2016",
+    "explanation": "The burden lay on the respondent creditors on the balance of probabilities."
+  },
+  {
+    "id": "ins-hard-27",
+    "difficulty": "Medium",
+    "category": "Insolvency",
+    "question": "In Emirates NBD v Al Kuwari, what could alternative service within the jurisdiction not be used to circumvent?",
+    "answer": "The requirement for permission to serve out of the jurisdiction",
+    "explanation": "The debtor was in Qatar, so the alternative service order was set aside."
+  },
+  {
+    "id": "ins-hard-30",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In BUPL Realisations [2026] CSOH 105, why were administrators refused a direction that paying the assignee creditor would breach sanctions?",
+    "answer": "They had not shown reasonable cause to suspect a nexus with funds reaching the sanctioned bank",
+    "explanation": "Russia (Sanctions) (EU Exit) Regulations 2019."
+  },
+  {
+    "id": "ins-hard-34",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "In GLAS v European Topsoho, for what consideration were SMCP shares worth about €85m transferred?",
+    "answer": "€1",
+    "explanation": "The transfer was an invalid transaction at an undervalue under s.423."
+  },
+  {
+    "id": "ins-hard-37",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which section of the Limitation Act 1980 defeated the limitation defence in Cavendish IP v On and On?",
+    "answer": "Section 21(1) (fraudulent breach of trust/duty)",
+    "explanation": "Increased deficit of £912,126."
+  },
+  {
+    "id": "ins-hard-40",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which Companies Act 2006 duties did Mr Upton breach in Gardner Aerospace v Upton?",
+    "answer": "Sections 171, 172 and 175",
+    "explanation": "He covertly lobbied against a debt-for-equity transaction."
+  },
+  {
+    "id": "ins-hard-43",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Within what time must directors file for insolvency under the EU directive?",
+    "answer": "Three months",
+    "explanation": "Part of the strengthened directors' obligations."
+  },
+  {
+    "id": "ins-hard-44",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which new CDDA section would s.227 of the Finance Bill 2026-27 introduce, and what is the maximum disqualification?",
+    "answer": "Section 5B, up to five years",
+    "explanation": "After a single summary conviction for failing to comply with HMRC securities legislation."
+  },
+  {
+    "id": "ins-hard-46",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Which statutory purpose of administration was considered achievable in Re PPE Medpro?",
+    "answer": "Paragraph 3(1)(c): realising property to distribute to secured or preferential creditors",
+    "explanation": "Liquidation was nonetheless ordered."
+  },
+  {
+    "id": "ins-hard-47",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Under amended r.18.30(2) IR 2016, who comes first in the hierarchy for approving an excess over the fees estimate?",
+    "answer": "The court (where it fixed the basis), then the creditors' committee, then the creditors",
+    "explanation": "Amendment Rules in force 22 June 2026."
+  },
+  {
+    "id": "ins-hard-48",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "What look-back period applies to the \"carried on business\" ground of bankruptcy jurisdiction under s.265?",
+    "answer": "Three years",
+    "explanation": "Lyons v Bridging Finance covered 20 July 2021 to 19 July 2024."
+  },
+  {
+    "id": "ins-hard-50",
+    "difficulty": "Hard",
+    "category": "Insolvency",
+    "question": "Why did the court make a winding-up order over a company already in CVL in Re Heba Pilates Ltd?",
+    "answer": "The voluntary liquidator had not shown the necessary independence and impartiality",
+    "explanation": "He was also ordered to pay the petitioners' costs personally on the indemnity basis."
+  },
+  {
+    "id": "gen-easy-01",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which country won the 2026 FIFA World Cup?",
+    "answer": "Spain",
+    "explanation": "Spain beat Argentina 1–0 after extra time on 19 July 2026 to win their second title."
+  },
+  {
+    "id": "gen-easy-02",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which three countries co-hosted the 2026 FIFA World Cup?",
+    "answer": "The United States, Canada and Mexico",
+    "explanation": "It was the first 48-team World Cup."
+  },
+  {
+    "id": "gen-easy-03",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Whom did Spain beat in the 2026 World Cup final?",
+    "answer": "Argentina",
+    "explanation": "1–0 after extra time at New York New Jersey Stadium."
+  },
+  {
+    "id": "gen-easy-04",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who scored the winning goal in the 2026 World Cup final?",
+    "answer": "Ferran Torres",
+    "explanation": "He scored in extra time after coming on as a substitute."
+  },
+  {
+    "id": "gen-easy-05",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which country hosted the 2026 Winter Olympics?",
+    "answer": "Italy (Milan and Cortina d'Ampezzo)",
+    "explanation": "Milano Cortina 2026 ran from 6 to 22 February."
+  },
+  {
+    "id": "gen-easy-06",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which nation topped the medal table at the 2026 Winter Olympics?",
+    "answer": "Norway",
+    "explanation": "Norway won 18 golds and a record 41 medals."
+  },
+  {
+    "id": "gen-easy-07",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which country won Eurovision 2026?",
+    "answer": "Bulgaria",
+    "explanation": "Dara won Bulgaria's first ever Eurovision title."
+  },
+  {
+    "id": "gen-easy-09",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "In which city was Eurovision 2026 held?",
+    "answer": "Vienna",
+    "explanation": "Austria hosted after JJ's 2025 win."
+  },
+  {
+    "id": "gen-easy-10",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Where did the United Kingdom finish at Eurovision 2026?",
+    "answer": "Last",
+    "explanation": "The UK received no public vote points and only one jury point."
+  },
+  {
+    "id": "gen-easy-11",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which club won the 2025/26 Premier League?",
+    "answer": "Arsenal",
+    "explanation": "Their first title in 22 years."
+  },
+  {
+    "id": "gen-easy-12",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who managed Arsenal to the 2025/26 Premier League title?",
+    "answer": "Mikel Arteta",
+    "explanation": "The first Arsenal manager to win the league since Arsène Wenger."
+  },
+  {
+    "id": "gen-easy-13",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 men's Ballon d'Or?",
+    "answer": "Harry Kane",
+    "explanation": "The first Englishman to win it since Michael Owen in 2001."
+  },
+  {
+    "id": "gen-easy-14",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Wimbledon men's singles title?",
+    "answer": "Jannik Sinner",
+    "explanation": "He beat Alexander Zverev in four sets to defend his title."
+  },
+  {
+    "id": "gen-easy-15",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which film won Best Picture at the 2026 Oscars?",
+    "answer": "One Battle After Another",
+    "explanation": "Paul Thomas Anderson's film won six Oscars."
+  },
+  {
+    "id": "gen-easy-16",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won Best Actor at the 2026 Oscars?",
+    "answer": "Michael B. Jordan",
+    "explanation": "For Sinners."
+  },
+  {
+    "id": "gen-easy-17",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which NASA mission flew astronauts around the Moon in April 2026?",
+    "answer": "Artemis II",
+    "explanation": "The first crewed lunar flight since 1972."
+  },
+  {
+    "id": "gen-easy-18",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which Venezuelan leader was captured by US forces in January 2026?",
+    "answer": "Nicolás Maduro",
+    "explanation": "He was flown to New York to face drug and terrorism charges."
+  },
+  {
+    "id": "gen-easy-19",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who replaced Keir Starmer as UK Prime Minister in July 2026?",
+    "answer": "Andy Burnham",
+    "explanation": "He became PM on 20 July 2026 after being elected Labour leader."
+  },
+  {
+    "id": "gen-easy-20",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who became the first woman Archbishop of Canterbury in 2026?",
+    "answer": "Sarah Mullally",
+    "explanation": "Formally installed on 25 March 2026."
+  },
+  {
+    "id": "gen-easy-21",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which anniversary did the United States celebrate on 4 July 2026?",
+    "answer": "Its 250th (semiquincentennial)",
+    "explanation": "250 years since the Declaration of Independence."
+  },
+  {
+    "id": "gen-easy-22",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which team won Super Bowl LX in February 2026?",
+    "answer": "The Seattle Seahawks",
+    "explanation": "They beat the New England Patriots 29–13."
+  },
+  {
+    "id": "gen-easy-23",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who headlined the Super Bowl halftime show in February 2026?",
+    "answer": "Bad Bunny",
+    "explanation": "The first halftime headline show performed primarily in Spanish."
+  },
+  {
+    "id": "gen-easy-24",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Whom did Taylor Swift marry in July 2026?",
+    "answer": "Travis Kelce",
+    "explanation": "At Madison Square Garden on 3 July 2026."
+  },
+  {
+    "id": "gen-easy-25",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which long-awaited video game was released in November 2026?",
+    "answer": "Grand Theft Auto VI",
+    "explanation": "It recorded $3.79bn in first-day sales."
+  },
+  {
+    "id": "gen-easy-26",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which Christopher Nolan film was released in July 2026?",
+    "answer": "The Odyssey",
+    "explanation": "Based on Homer's epic poem."
+  },
+  {
+    "id": "gen-easy-27",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who played Odysseus in Nolan's The Odyssey?",
+    "answer": "Matt Damon",
+    "explanation": "The cast included Tom Holland, Zendaya and Anne Hathaway."
+  },
+  {
+    "id": "gen-easy-28",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Tour de France?",
+    "answer": "Tadej Pogačar",
+    "explanation": "A record-equalling fifth win."
+  },
+  {
+    "id": "gen-easy-29",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Formula One Drivers' Championship?",
+    "answer": "Kimi Antonelli",
+    "explanation": "The youngest champion in F1 history, aged 20."
+  },
+  {
+    "id": "gen-easy-30",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which strait did Iran blockade during the 2026 Middle East war?",
+    "answer": "The Strait of Hormuz",
+    "explanation": "This pushed up oil prices worldwide."
+  },
+  {
+    "id": "gen-easy-31",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which deadly disease had a major outbreak in the DR Congo in 2026?",
+    "answer": "Ebola",
+    "explanation": "The WHO declared an emergency on 17 May 2026."
+  },
+  {
+    "id": "gen-easy-32",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who was sworn in as Mayor of New York City on 1 January 2026?",
+    "answer": "Zohran Mamdani",
+    "explanation": "A self-described democratic socialist."
+  },
+  {
+    "id": "gen-easy-35",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which party took control of both houses of the US Congress in the 2026 midterms?",
+    "answer": "The Democrats",
+    "explanation": "The midterm elections were held on 3 November 2026."
+  },
+  {
+    "id": "gen-easy-36",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which country won the 2026 men's T20 Cricket World Cup?",
+    "answer": "India",
+    "explanation": "India beat New Zealand on 8 March for their third title."
+  },
+  {
+    "id": "gen-easy-38",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which team won the 2026 NBA championship?",
+    "answer": "The New York Knicks",
+    "explanation": "Their third title; Jalen Brunson was Finals MVP."
+  },
+  {
+    "id": "gen-easy-39",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "The 2026 biopic Michael is about which singer?",
+    "answer": "Michael Jackson",
+    "explanation": "It grossed more than $600m worldwide."
+  },
+  {
+    "id": "gen-easy-40",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which pope released his first encyclical in May 2026?",
+    "answer": "Pope Leo XIV",
+    "explanation": "It was called Magnifica humanitas and focused on the risks of AI."
+  },
+  {
+    "id": "gen-easy-41",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Whose 100th birth anniversary was celebrated on 1 June 2026?",
+    "answer": "Marilyn Monroe",
+    "explanation": "She was born on 1 June 1926."
+  },
+  {
+    "id": "gen-easy-42",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which famous US highway turned 100 in November 2026?",
+    "answer": "Route 66",
+    "explanation": "It opened in 1926."
+  },
+  {
+    "id": "gen-easy-43",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 women's Ballon d'Or?",
+    "answer": "Alexia Putellas",
+    "explanation": "Her third Ballon d'Or."
+  },
+  {
+    "id": "gen-easy-44",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "In which London venue was the 2026 Ballon d'Or ceremony held?",
+    "answer": "The London Palladium",
+    "explanation": "The first time it was held in England."
+  },
+  {
+    "id": "gen-easy-46",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Who became King of Norway in August 2026?",
+    "answer": "Haakon VIII",
+    "explanation": "He succeeded his father, Harald V."
+  },
+  {
+    "id": "gen-easy-47",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which country left OPEC on 1 May 2026?",
+    "answer": "The United Arab Emirates",
+    "explanation": "A major shift in oil-producer politics."
+  },
+  {
+    "id": "gen-easy-48",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "What is the capital of Australia?",
+    "answer": "Canberra",
+    "explanation": "Not Sydney or Melbourne."
+  },
+  {
+    "id": "gen-easy-49",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "What is the chemical symbol for gold?",
+    "answer": "Au",
+    "explanation": "From the Latin aurum."
+  },
+  {
+    "id": "gen-easy-50",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which planet is known as the Red Planet?",
+    "answer": "Mars",
+    "explanation": "Its colour comes from iron oxide on the surface."
+  },
+  {
+    "id": "gen-medium-01",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which country finished third at the 2026 World Cup?",
+    "answer": "England",
+    "explanation": "England beat France in the third-place play-off on 18 July."
+  },
+  {
+    "id": "gen-medium-02",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who knocked England out of the 2026 World Cup semi-finals?",
+    "answer": "Argentina",
+    "explanation": "Argentina then lost the final to Spain."
+  },
+  {
+    "id": "gen-medium-03",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "How many teams took part in the 2026 World Cup?",
+    "answer": "48",
+    "explanation": "The first expanded tournament, with 104 matches."
+  },
+  {
+    "id": "gen-medium-12",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which film set a record with 16 Oscar nominations for the 2026 ceremony?",
+    "answer": "Sinners",
+    "explanation": "Ryan Coogler's film won four awards."
+  },
+  {
+    "id": "gen-medium-13",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Kendrick Lamar became the most awarded hip-hop artist at the 2026 Grammys. How many Grammys did that bring him to?",
+    "answer": "27",
+    "explanation": "He won five on the night."
+  },
+  {
+    "id": "gen-medium-14",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Artemis II broke the distance record from Earth set by which mission?",
+    "answer": "Apollo 13 (1970)",
+    "explanation": "The crew reached 252,756 miles from Earth."
+  },
+  {
+    "id": "gen-medium-15",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "On what date did Artemis II launch?",
+    "answer": "1 April 2026",
+    "explanation": "It returned on 10 April."
+  },
+  {
+    "id": "gen-medium-16",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Wimbledon women's singles title?",
+    "answer": "Linda Mosková",
+    "explanation": "She beat fellow Czech Karolína Muchová."
+  },
+  {
+    "id": "gen-medium-19",
+    "difficulty": "Easy",
+    "category": "General Knowledge",
+    "question": "Which club did Harry Kane play for when he won the 2026 Ballon d'Or?",
+    "answer": "Bayern Munich",
+    "explanation": "He won the Bundesliga and German Cup in 2025/26."
+  },
+  {
+    "id": "gen-medium-20",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who was the last Englishman before Harry Kane to win the Ballon d'Or?",
+    "answer": "Michael Owen",
+    "explanation": "In 2001."
+  },
+  {
+    "id": "gen-medium-22",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "In which season had Arsenal last won the league before 2025/26?",
+    "answer": "2003/04",
+    "explanation": "The \"Invincibles\" season."
+  },
+  {
+    "id": "gen-medium-23",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who set a new all-time Premier League appearance record in 2025/26?",
+    "answer": "James Milner",
+    "explanation": "658 appearances."
+  },
+  {
+    "id": "gen-medium-24",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who set a single-season Premier League assists record in 2025/26?",
+    "answer": "Bruno Fernandes",
+    "explanation": "He reached 21 assists on the final day."
+  },
+  {
+    "id": "gen-medium-25",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which English club won the 2026 Europa League?",
+    "answer": "Aston Villa",
+    "explanation": "Crystal Palace won the Conference League."
+  },
+  {
+    "id": "gen-medium-27",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which horse won the 2026 Kentucky Derby?",
+    "answer": "Golden Tempo",
+    "explanation": "The first Derby winner trained by a woman."
+  },
+  {
+    "id": "gen-medium-32",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which Iranian leader was killed in a February 2026 airstrike?",
+    "answer": "Ayatollah Ali Khamenei",
+    "explanation": "The US-Israeli attack started a regional war."
+  },
+  {
+    "id": "gen-medium-33",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "How much did SpaceX raise in its record June 2026 IPO?",
+    "answer": "$75 billion",
+    "explanation": "Elon Musk became the world's first trillionaire."
+  },
+  {
+    "id": "gen-medium-34",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "How much did Anthropic raise in its record November 2026 IPO?",
+    "answer": "$81.3 billion",
+    "explanation": "Its valuation reached $2 trillion."
+  },
+  {
+    "id": "gen-medium-35",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Nobel Prize in Literature?",
+    "answer": "Anne Carson",
+    "explanation": "The Canadian poet."
+  },
+  {
+    "id": "gen-medium-36",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who won the 2026 Nobel Peace Prize?",
+    "answer": "Navi Pillay",
+    "explanation": "The former UN human rights chief."
+  },
+  {
+    "id": "gen-medium-37",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which show was the big winner at the 2026 Emmys?",
+    "answer": "Widow's Bay",
+    "explanation": "It won 14 Emmys, including best comedy."
+  },
+  {
+    "id": "gen-medium-42",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "In which city did the Obama Presidential Center open in June 2026?",
+    "answer": "Chicago",
+    "explanation": "It opened on 19 June 2026."
+  },
+  {
+    "id": "gen-medium-45",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "What milestone did Voyager 1 reach in November 2026?",
+    "answer": "One light-day from Earth",
+    "explanation": "About 26 billion km away."
+  },
+  {
+    "id": "gen-medium-46",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Who presented Strictly Come Dancing in 2026?",
+    "answer": "Emma Willis, Johannes Radebe and Josh Widdicombe",
+    "explanation": "The first time the show had three hosts."
+  },
+  {
+    "id": "gen-hard-08",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "How many sets did the 2026 Wimbledon men's final go to?",
+    "answer": "Four",
+    "explanation": "Sinner won 6–7(7), 7–6(2), 6–3, 6–4."
+  },
+  {
+    "id": "gen-hard-10",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "How many goals did Harry Kane score for club and country in 2025/26?",
+    "answer": "73",
+    "explanation": "According to UEFA."
+  },
+  {
+    "id": "gen-hard-11",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "How many points did Arsenal finish on in 2025/26?",
+    "answer": "85",
+    "explanation": "Seven ahead of Manchester City."
+  },
+  {
+    "id": "gen-hard-20",
+    "difficulty": "Medium",
+    "category": "General Knowledge",
+    "question": "Which month did Iranian forces begin the 2026 crackdown on nationwide protests?",
+    "answer": "08-Jan-26",
+    "explanation": "The deadliest repression since 1979."
+  },
+  {
+    "id": "gen-hard-21",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "How many pages of the Epstein files did the US DOJ release on 30 January 2026?",
+    "answer": "More than three million",
+    "explanation": "According to Britannica."
+  },
+  {
+    "id": "gen-hard-26",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "What were GTA VI's first-day retail sales?",
+    "answer": "$3.79 billion",
+    "explanation": "A record."
+  },
+  {
+    "id": "gen-hard-27",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "What valuation did SpaceX reach at its June 2026 IPO?",
+    "answer": "$1.77 trillion",
+    "explanation": "It raised $75bn."
+  },
+  {
+    "id": "gen-hard-28",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "What valuation did Anthropic reach after its November 2026 IPO?",
+    "answer": "About $2 trillion",
+    "explanation": "Shares surged in early trading."
+  },
+  {
+    "id": "gen-hard-36",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "At least how many House seats did the Democrats win in the 2026 midterms?",
+    "answer": "259",
+    "explanation": "Their largest majority since 1990."
+  },
+  {
+    "id": "gen-hard-37",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "How old was Kimi Antonelli when he won the 2026 F1 title?",
+    "answer": "20",
+    "explanation": "The youngest champion ever."
+  },
+  {
+    "id": "gen-hard-38",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "By roughly how much did Brent crude fall in November 2026?",
+    "answer": "About 19%",
+    "explanation": "US crude fell by about 21%."
+  },
+  {
+    "id": "gen-hard-40",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "What was the UFC event held at the White House on 14 June 2026 called?",
+    "answer": "UFC Freedom 250",
+    "explanation": "It was held on President Trump's 80th birthday."
+  },
+  {
+    "id": "gen-hard-41",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "Who was convicted in August 2026 of the 1996 murder of Tupac Shakur?",
+    "answer": "Duane \"Keffe D\" Davis",
+    "explanation": "Found guilty of first-degree murder."
+  },
+  {
+    "id": "gen-hard-45",
+    "difficulty": "Hard",
+    "category": "General Knowledge",
+    "question": "After how many days was Jensen Huang reinstated as NVIDIA CEO in November 2026?",
+    "answer": "11 days",
+    "explanation": "After intervention by President Trump."
+  },
+  {
+    "id": "fes-easy-01",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is the name of the reindeer with a red nose?",
+    "answer": "Rudolph",
+    "explanation": "From the 1939 story and 1949 song."
+  },
+  {
+    "id": "fes-easy-04",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What do people traditionally pull at Christmas dinner in Britain?",
+    "answer": "Christmas crackers",
+    "explanation": "They contain a hat, a joke and a small gift."
+  },
+  {
+    "id": "fes-easy-05",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Under which plant do people traditionally kiss at Christmas?",
+    "answer": "Mistletoe",
+    "explanation": "A tradition with roots in pagan custom."
+  },
+  {
+    "id": "fes-easy-06",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Down what does Father Christmas traditionally enter a house?",
+    "answer": "The chimney",
+    "explanation": "Hence leaving stockings by the fireplace."
+  },
+  {
+    "id": "fes-easy-07",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who wrote A Christmas Carol?",
+    "answer": "Charles Dickens",
+    "explanation": "Published in 1843."
+  },
+  {
+    "id": "fes-easy-08",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is the name of the protagonist in A Christmas Carol?",
+    "answer": "Ebenezer Scrooge",
+    "explanation": "He is visited by three spirits."
+  },
+  {
+    "id": "fes-easy-09",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What song is sung in Raymond Briggs' The Snowman?",
+    "answer": "\"Walking in the Air\"",
+    "explanation": "Written by Howard Blake."
+  },
+  {
+    "id": "fes-easy-10",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Which green Dr Seuss character stole Christmas?",
+    "answer": "The Grinch",
+    "explanation": "From How the Grinch Stole Christmas! (1957)."
+  },
+  {
+    "id": "fes-easy-11",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who starred as Buddy in the film Elf?",
+    "answer": "Will Ferrell",
+    "explanation": "Released in 2003."
+  },
+  {
+    "id": "fes-easy-12",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is the name of the boy left behind in Home Alone?",
+    "answer": "Kevin McCallister",
+    "explanation": "Played by Macaulay Culkin."
+  },
+  {
+    "id": "fes-easy-13",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What three gifts did the three wise men bring?",
+    "answer": "Gold, frankincense and myrrh",
+    "explanation": "According to Matthew's Gospel."
+  },
+  {
+    "id": "fes-easy-14",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "In which town was Jesus born, according to the Bible?",
+    "answer": "Bethlehem",
+    "explanation": "In Judea."
+  },
+  {
+    "id": "fes-easy-15",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "How many days of Christmas are there in the traditional carol?",
+    "answer": "Twelve",
+    "explanation": "From 25 December to 5 January."
+  },
+  {
+    "id": "fes-easy-16",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What did \"my true love\" give on the first day of Christmas?",
+    "answer": "A partridge in a pear tree",
+    "explanation": "The first verse of \"The Twelve Days of Christmas\"."
+  },
+  {
+    "id": "fes-easy-17",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is Frosty?",
+    "answer": "A snowman",
+    "explanation": "From the song \"Frosty the Snowman\"."
+  },
+  {
+    "id": "fes-easy-18",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who are Father Christmas's traditional helpers?",
+    "answer": "Elves",
+    "explanation": "They make the toys in his workshop."
+  },
+  {
+    "id": "fes-easy-19",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Where does Father Christmas traditionally live?",
+    "answer": "The North Pole",
+    "explanation": "Some say Lapland."
+  },
+  {
+    "id": "fes-easy-20",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is traditionally poured over a Christmas pudding and set alight?",
+    "answer": "Brandy",
+    "explanation": "Before it is brought to the table."
+  },
+  {
+    "id": "fes-easy-21",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is the filling of a mince pie called?",
+    "answer": "Mincemeat",
+    "explanation": "A mixture of dried fruit, spices and suet."
+  },
+  {
+    "id": "fes-easy-22",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Which band sang \"Fairytale of New York\" with Kirsty MacColl?",
+    "answer": "The Pogues",
+    "explanation": "Released in 1987."
+  },
+  {
+    "id": "fes-easy-23",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who sings \"All I Want for Christmas Is You\"?",
+    "answer": "Mariah Carey",
+    "explanation": "Released in 1994."
+  },
+  {
+    "id": "fes-easy-24",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Which duo released \"Last Christmas\"?",
+    "answer": "Wham!",
+    "explanation": "George Michael and Andrew Ridgeley."
+  },
+  {
+    "id": "fes-easy-27",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "At what time is the monarch's Christmas broadcast traditionally shown in the UK?",
+    "answer": "3pm",
+    "explanation": "On Christmas Day."
+  },
+  {
+    "id": "fes-easy-28",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who composed The Nutcracker ballet?",
+    "answer": "Tchaikovsky",
+    "explanation": "It premiered in 1892."
+  },
+  {
+    "id": "fes-easy-29",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What animals pull Father Christmas's sleigh?",
+    "answer": "Reindeer",
+    "explanation": "Led by Rudolph."
+  },
+  {
+    "id": "fes-easy-30",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Where is a Christmas wreath usually hung?",
+    "answer": "On the front door",
+    "explanation": "A symbol of welcome."
+  },
+  {
+    "id": "fes-easy-32",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Brussels sprouts are named after a city in which country?",
+    "answer": "Belgium",
+    "explanation": "They were grown around Brussels."
+  },
+  {
+    "id": "fes-easy-33",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What colour are holly berries?",
+    "answer": "Red",
+    "explanation": "Holly is a traditional Christmas decoration."
+  },
+  {
+    "id": "fes-easy-34",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What shape is a traditional candy cane?",
+    "answer": "A \"J\" (a shepherd's crook)",
+    "explanation": "Usually red and white striped."
+  },
+  {
+    "id": "fes-easy-36",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is the Spanish word for Christmas?",
+    "answer": "Navidad",
+    "explanation": "As in \"Feliz Navidad\"."
+  },
+  {
+    "id": "fes-easy-37",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "In \"Jingle Bells\", what animal pulls the sleigh?",
+    "answer": "A horse",
+    "explanation": "\"A one-horse open sleigh\"."
+  },
+  {
+    "id": "fes-easy-38",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Which drinks brand's festive adverts use the slogan \"Holidays are coming\"?",
+    "answer": "Coca-Cola",
+    "explanation": "Featuring the famous red trucks."
+  },
+  {
+    "id": "fes-easy-39",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "In The Muppet Christmas Carol, who plays Bob Cratchit?",
+    "answer": "Kermit the Frog",
+    "explanation": "Michael Caine plays Scrooge."
+  },
+  {
+    "id": "fes-easy-40",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who plays the Prime Minister in Love Actually?",
+    "answer": "Hugh Grant",
+    "explanation": "Released in 2003."
+  },
+  {
+    "id": "fes-easy-42",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "What is a Yule log as a dessert?",
+    "answer": "A chocolate sponge roll decorated like a log",
+    "explanation": "Also known as a bûche de Noël."
+  },
+  {
+    "id": "fes-easy-43",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "How many sides does a snowflake usually have?",
+    "answer": "Six",
+    "explanation": "Because of the structure of ice crystals."
+  },
+  {
+    "id": "fes-easy-45",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Counting Rudolph, how many reindeer pull Father Christmas's sleigh?",
+    "answer": "Nine",
+    "explanation": "The eight from the poem plus Rudolph."
+  },
+  {
+    "id": "fes-easy-47",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Who won Strictly Come Dancing in 2025?",
+    "answer": "Karen Carney",
+    "explanation": "With her professional partner Carlos Gu."
+  },
+  {
+    "id": "fes-easy-48",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "How many presenters hosted Strictly Come Dancing in 2026?",
+    "answer": "Three",
+    "explanation": "Emma Willis, Johannes Radebe and Josh Widdicombe."
+  },
+  {
+    "id": "fes-easy-49",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "In which language was \"Silent Night\" originally written?",
+    "answer": "German",
+    "explanation": "\"Stille Nacht\"."
+  },
+  {
+    "id": "fes-easy-50",
+    "difficulty": "Easy",
+    "category": "Festive",
+    "question": "Which fairy tale features a house made of gingerbread?",
+    "answer": "Hansel and Gretel",
+    "explanation": "Recorded by the Brothers Grimm."
+  },
+  {
+    "id": "fes-medium-01",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Name the three reindeer whose names start with \"D\".",
+    "answer": "Dasher, Dancer and Donner (also spelt Donder)",
+    "explanation": "From \"A Visit from St. Nicholas\"."
+  },
+  {
+    "id": "fes-medium-02",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which poem first named Father Christmas's reindeer?",
+    "answer": "\"A Visit from St. Nicholas\" (\"'Twas the Night Before Christmas\")",
+    "explanation": "Published in 1823."
+  },
+  {
+    "id": "fes-medium-04",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Name the three ghosts who visit Scrooge after Marley.",
+    "answer": "The Ghosts of Christmas Past, Present and Yet to Come",
+    "explanation": "From A Christmas Carol."
+  },
+  {
+    "id": "fes-medium-05",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What is Tiny Tim's surname?",
+    "answer": "Cratchit",
+    "explanation": "Son of Bob Cratchit."
+  },
+  {
+    "id": "fes-medium-06",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "In which year was A Christmas Carol published?",
+    "answer": "1843",
+    "explanation": "On 19 December 1843."
+  },
+  {
+    "id": "fes-medium-07",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Who commissioned the first commercial Christmas card in 1843?",
+    "answer": "Sir Henry Cole",
+    "explanation": "Illustrated by John Callcott Horsley."
+  },
+  {
+    "id": "fes-medium-08",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which London confectioner is credited with inventing the Christmas cracker?",
+    "answer": "Tom Smith",
+    "explanation": "In the 1840s."
+  },
+  {
+    "id": "fes-medium-09",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What was the name of the charity supergroup behind \"Do They Know It's Christmas?\" in 1984?",
+    "answer": "Band Aid",
+    "explanation": "Organised to raise money for famine relief in Ethiopia."
+  },
+  {
+    "id": "fes-medium-10",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Who co-founded Band Aid with Midge Ure?",
+    "answer": "Bob Geldof",
+    "explanation": "They co-wrote the song."
+  },
+  {
+    "id": "fes-medium-11",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which act had several UK Christmas number ones with songs about sausage rolls?",
+    "answer": "LadBaby",
+    "explanation": "Raising money for the Trussell Trust."
+  },
+  {
+    "id": "fes-medium-15",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "In which building is Die Hard set?",
+    "answer": "Nakatomi Plaza",
+    "explanation": "In Los Angeles, on Christmas Eve."
+  },
+  {
+    "id": "fes-medium-16",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What nickname do the burglars give themselves in Home Alone?",
+    "answer": "The Wet Bandits",
+    "explanation": "Harry and Marv."
+  },
+  {
+    "id": "fes-medium-17",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What is the name of the girl who receives the nutcracker in The Nutcracker?",
+    "answer": "Clara (Marie in some versions)",
+    "explanation": "The ballet opens at a Christmas Eve party."
+  },
+  {
+    "id": "fes-medium-20",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "On what date is St Stephen's Day?",
+    "answer": "26 December",
+    "explanation": "Also Boxing Day in the UK."
+  },
+  {
+    "id": "fes-medium-21",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which saint is the origin of Santa Claus?",
+    "answer": "St Nicholas of Myra",
+    "explanation": "A 4th-century bishop known for secret gift-giving."
+  },
+  {
+    "id": "fes-medium-23",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which country gives London the Trafalgar Square Christmas tree each year?",
+    "answer": "Norway",
+    "explanation": "A gift from the people of Oslo."
+  },
+  {
+    "id": "fes-medium-25",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What is given on the fifth day of Christmas?",
+    "answer": "Five gold rings",
+    "explanation": "In \"The Twelve Days of Christmas\"."
+  },
+  {
+    "id": "fes-medium-26",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "How many gifts are given in total across all verses of \"The Twelve Days of Christmas\"?",
+    "answer": "364",
+    "explanation": "One for nearly every day of the year."
+  },
+  {
+    "id": "fes-medium-30",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "In which country is it a tradition to eat KFC at Christmas?",
+    "answer": "Japan",
+    "explanation": "Following a 1970s marketing campaign."
+  },
+  {
+    "id": "fes-medium-32",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which coin was traditionally hidden in a Christmas pudding?",
+    "answer": "A sixpence",
+    "explanation": "Said to bring luck to the finder."
+  },
+  {
+    "id": "fes-medium-39",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "Which band had a hit with \"I Wish It Could Be Christmas Everyday\"?",
+    "answer": "Wizzard",
+    "explanation": "Released in 1973."
+  },
+  {
+    "id": "fes-medium-43",
+    "difficulty": "Medium",
+    "category": "Festive",
+    "question": "What is the name of the Grinch's dog?",
+    "answer": "Max",
+    "explanation": "He is made to dress as a reindeer."
+  },
+  {
+    "id": "fes-hard-03",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What was Marley's first name in A Christmas Carol?",
+    "answer": "Jacob",
+    "explanation": "Scrooge's late business partner."
+  },
+  {
+    "id": "fes-hard-04",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What is the name of Scrooge's nephew?",
+    "answer": "Fred",
+    "explanation": "He invites Scrooge to Christmas dinner."
+  },
+  {
+    "id": "fes-hard-11",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What was the first song performed in space?",
+    "answer": "\"Jingle Bells\"",
+    "explanation": "Played by the Gemini 6 crew in December 1965."
+  },
+  {
+    "id": "fes-hard-12",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Good King Wenceslas was the Duke of where?",
+    "answer": "Bohemia",
+    "explanation": "Václav I, a 10th-century duke."
+  },
+  {
+    "id": "fes-hard-14",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "In which city did The Nutcracker premiere in 1892?",
+    "answer": "St Petersburg",
+    "explanation": "At the Mariinsky Theatre."
+  },
+  {
+    "id": "fes-hard-23",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "In which US state is the town of Santa Claus?",
+    "answer": "Indiana",
+    "explanation": "It receives thousands of letters to Santa."
+  },
+  {
+    "id": "fes-hard-24",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "To which country does Christmas Island in the Indian Ocean belong?",
+    "answer": "Australia",
+    "explanation": "Named on Christmas Day 1643."
+  },
+  {
+    "id": "fes-hard-27",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Which character had the 1993 UK Christmas number one?",
+    "answer": "Mr Blobby",
+    "explanation": "With \"Mr Blobby\"."
+  },
+  {
+    "id": "fes-hard-28",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Which Rage Against the Machine song was the 2009 UK Christmas number one?",
+    "answer": "\"Killing in the Name\"",
+    "explanation": "After a social media campaign."
+  },
+  {
+    "id": "fes-hard-29",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "How many consecutive UK Christmas number ones did LadBaby achieve?",
+    "answer": "Five (2018–2022)",
+    "explanation": "A record run."
+  },
+  {
+    "id": "fes-hard-30",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What is the title of Billy Mack's Christmas song in Love Actually?",
+    "answer": "\"Christmas Is All Around\"",
+    "explanation": "A reworking of \"Love Is All Around\"."
+  },
+  {
+    "id": "fes-hard-31",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Who is the villain in Die Hard?",
+    "answer": "Hans Gruber",
+    "explanation": "Played by Alan Rickman."
+  },
+  {
+    "id": "fes-hard-32",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "In which city do the McCallisters holiday in Home Alone?",
+    "answer": "Paris",
+    "explanation": "Kevin is left behind in Chicago."
+  },
+  {
+    "id": "fes-hard-33",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Which department store is featured in Miracle on 34th Street?",
+    "answer": "Macy's",
+    "explanation": "Kris Kringle works as its Santa."
+  },
+  {
+    "id": "fes-hard-34",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Who narrates The Muppet Christmas Carol?",
+    "answer": "Gonzo (as Charles Dickens), with Rizzo the Rat",
+    "explanation": "Released in 1992."
+  },
+  {
+    "id": "fes-hard-39",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What does the \"X\" in \"Xmas\" stand for?",
+    "answer": "Chi, the first letter of \"Christ\" in Greek",
+    "explanation": "It is not a modern abbreviation."
+  },
+  {
+    "id": "fes-hard-40",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "What is given on the seventh day of Christmas?",
+    "answer": "Seven swans a-swimming",
+    "explanation": "In \"The Twelve Days of Christmas\"."
+  },
+  {
+    "id": "fes-hard-42",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Who sang with The Pogues on \"Fairytale of New York\"?",
+    "answer": "Kirsty MacColl",
+    "explanation": "Released in 1987."
+  },
+  {
+    "id": "fes-hard-46",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Which actor plays several roles, including the conductor, in The Polar Express (2004)?",
+    "answer": "Tom Hanks",
+    "explanation": "Using performance capture."
+  },
+  {
+    "id": "fes-hard-49",
+    "difficulty": "Hard",
+    "category": "Festive",
+    "question": "Which country's tradition is the Yule Lads, 13 mischievous figures?",
+    "answer": "Iceland",
+    "explanation": "They visit in the 13 nights before Christmas."
+  }
+]
