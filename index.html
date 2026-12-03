@@ -1,1 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>IN-SOLV-UNO!</title>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+<style>
+body {
+  background:#111c30;color:white;font-family:Arial,sans-serif;
+  margin:0;padding:30px;text-align:center
+}
+main {max-width:750px;margin:auto}
+h1 {color:#f4c15d;font-size:42px}
+.panel {background:#20314d;padding:25px;border-radius:15px;margin:20px 0}
+input {padding:12px;border-radius:7px;border:0;margin:6px;width:220px}
+button {padding:13px 20px;border:0;border-radius:8px;
+background:#f4c15d;font-weight:bold;cursor:pointer;margin:6px}
+button:disabled {opacity:.4}
+#status {color:#f4c15d;margin:15px}
+.big {font-size:30px;font-weight:bold}
+.muted {color:#b7c4d7}
+</style>
+</head>
+<body>
+<main>
+<h1>IN-SOLV-UNO!</h1>
+<p class="muted">The insolvency game show</p>
+
+<section id="setup" class="panel">
+<h2>Enter the game</h2>
+<p>Create a room on one laptop, then join it on the other.</p>
+<button id="create">CREATE GAME</button>
+<hr>
+<input id="code" placeholder="Enter room code">
+<button id="join">JOIN GAME</button>
+<div id="status">Connecting to Supabase...</div>
+</section>
+
+<section id="game" class="panel" hidden>
+<h2>Game room</h2>
+<div class="big" id="room"></div>
+<p class="muted">Share this code with the other operator.</p>
+<div id="connection"></div>
+<h3>Shared game status</h3>
+<div class="big" id="display">Ready!</div>
+<input id="message" placeholder="Enter a test message">
+<br>
+<button id="update">UPDATE SHARED SCREEN</button>
+</section>
+</main>
+
+<script>
+const SUPABASE_URL = "PASTE_PROJECT_URL_HERE";
+const SUPABASE_KEY = "PASTE_PUBLISHABLE_KEY_HERE";
+
+const $ = id => document.getElementById(id);
+let db, sessionId, roomCode, gameState, channel;
+
+async function start() {
+  if (SUPABASE_URL.includes("PASTE_") ||
+      SUPABASE_KEY.includes("PASTE_")) {
+    $("status").textContent =
+      "Please add your Supabase connection details to the code.";
+    return;
+  }
+
+  db = window.supabase.createClient(
+    SUPABASE_URL, SUPABASE_KEY
+  );
+
+  const {error} = await db.auth.signInAnonymously();
+
+  if (error) {
+    $("status").textContent = "Connection error: " + error.message;
+    return;
+  }
+
+  $("status").textContent = "Connected. Ready to create or join.";
+}
+
+async function openRoom(id, code) {
+  sessionId = id;
+  roomCode = code;
+
+  const {data,error} = await db
+    .from("game_sessions")
+    .select("id,join_code,state")
+    .eq("id",id)
+    .single();
+
+  if (error) {
+    alert("Unable to open room: " + error.message);
+    return;
+  }
+
+  gameState = data.state || {};
+
+  $("setup").hidden = true;
+  $("game").hidden = false;
+  $("room").textContent = code;
+  $("display").textContent = gameState.testMessage || "Ready!";
+
+channel = db.channel("room-" + id)
+    .on("postgres_changes", {
+      event:"UPDATE",
+      schema:"public",
+      table:"game_sessions",
+      filter:"id=eq." + id
+    }, payload => {
+      gameState = payload.new.state || {};
+      $("display").textContent =
+        gameState.testMessage || "Ready!";
+      $("connection").textContent = "Live updates connected";
+    })
+    .subscribe(status => {
+      $("connection").textContent = status;
+    });
+}
+
+$("create").onclick = async () => {
+  $("status").textContent = "Creating game...";
+
+  const {data,error} = await db.rpc(
+    "create_game_session",
+    {_initial_state:{testMessage:"Game created successfully!"}}
+  );
+
+  if (error) {
+    $("status").textContent = error.message;
+    return;
+  }
+
+  const result = Array.isArray(data) ? data[0] : data;
+  await openRoom(result.session_id,result.join_code);
+};
+
+$("join").onclick = async () => {
+  const code = $("code").value.trim().toUpperCase();
+
+  if (!code) return alert("Enter the room code.");
+
+  const {data,error} = await db.rpc(
+    "join_game_session",
+    {_join_code:code}
+  );
+
+  if (error) {
+    alert("Unable to join: " + error.message);
+    return;
+  }
+
+  await openRoom(data,code);
+};
+
+$("update").onclick = async () => {
+  gameState.testMessage =
+    $("message").value || "IN-SOLV-UNO is working!";
+
+  const {error} = await db
+    .from("game_sessions")
+    .update({state:gameState})
+    .eq("id",sessionId);
+
+  if (error) {
+    alert("Update failed: " + error.message);
+  }
+};
+
+start();
+</script>
+</body>
+</html>
 
