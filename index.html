@@ -2,564 +2,455 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>IN-SOLV-UNO!</title>
+
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
 <style>
-:root{--navy:#101a30;--panel:#1c2b47;--gold:#e3bd61;--cream:#f5f0e4;--muted:#aab6c9;--red:#c75b5b;--green:#4ca783}
-*{box-sizing:border-box}
-body{margin:0;background:var(--navy);color:var(--cream);font-family:Arial,sans-serif}
-header{padding:20px;text-align:center;border-bottom:1px solid #34445e;background:#0b1427}
-header h1{margin:0;color:var(--gold);font-size:clamp(27px,5vw,42px);letter-spacing:2px}
-header p{margin:7px 0 0;color:var(--muted)}
-main{max-width:1200px;margin:22px auto;padding:0 15px}
-.panel{background:var(--panel);border:1px solid #354765;border-radius:12px;padding:18px;margin-bottom:16px}
-h2,h3{color:var(--gold);margin-top:0}
-h2{font-size:22px}
-h3{font-size:17px}
-button,input,select,textarea{font:inherit}
-button{border:0;border-radius:7px;padding:11px 15px;background:var(--gold);color:#17223a;font-weight:bold;cursor:pointer;margin:4px}
-button:hover{filter:brightness(1.08)}
-button:disabled{opacity:.35;cursor:not-allowed}
-button.secondary{background:#405474;color:white}
-button.danger{background:var(--red);color:white}
-button.good{background:var(--green);color:white}
-input,select,textarea{width:100%;padding:11px;border:1px solid #52637d;border-radius:7px;background:#101a30;color:white;margin:5px 0}
-textarea{min-height:90px;resize:vertical}
-label{display:block;color:var(--muted);font-size:13px;margin-top:9px}
-.small{font-size:12px;color:var(--muted)}
-.row{display:flex;gap:9px;flex-wrap:wrap;align-items:center}
-.row>*{flex:1}
-.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-.center{text-align:center}
-.big{font-size:clamp(25px,5vw,40px);font-weight:bold}
-.gold{color:var(--gold)}
-.muted{color:var(--muted)}
-.status{padding:10px;background:#0d172a;border-radius:7px;color:var(--gold);overflow-wrap:anywhere}
-.hidden{display:none!important}
-hr{border:0;border-top:1px solid #40516b;margin:17px 0}
-table{width:100%;border-collapse:collapse}
-th,td{text-align:left;padding:9px;border-bottom:1px solid #40516b}
-th{color:var(--gold)}
-.score{font-weight:bold;color:var(--gold);text-align:right}
-.tag{display:inline-block;padding:5px 8px;border-radius:5px;background:#344866;color:#fff;font-size:12px;margin:2px}
-.question{font-size:clamp(21px,4vw,30px);line-height:1.35;margin:20px 0}
-.answer{background:#101a30;padding:14px;border-radius:8px;margin:12px 0}
-.wheel{width:190px;height:190px;border-radius:50%;margin:20px auto;border:7px solid var(--gold);display:flex;align-items:center;justify-content:center;background:conic-gradient(#263c5c 0 25%,#a37b32 25% 50%,#263c5c 50% 75%,#a37b32 75% 100%);box-shadow:0 0 20px #0008}
-.wheel span{background:var(--navy);border:2px solid var(--gold);border-radius:50%;padding:20px;font-weight:bold}
-.actions{display:flex;flex-wrap:wrap;gap:5px}
-footer{text-align:center;color:var(--muted);padding:20px;font-size:12px}
-@media(max-width:600px){.panel{padding:13px}.row{display:block}.row button{width:100%;margin:4px 0}table{font-size:13px}}
+  body {
+    margin: 0;
+    padding: 30px 16px;
+    background: #101b32;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+    text-align: center;
+  }
+
+  .container {
+    max-width: 620px;
+    margin: 30px auto;
+    padding: 30px;
+    background: #1c2b48;
+    border: 1px solid #c9a64b;
+    border-radius: 14px;
+  }
+
+  h1 {
+    color: #e5c46b;
+    font-size: 36px;
+    margin-bottom: 5px;
+  }
+
+  .subtitle {
+    color: #cbd5e1;
+    margin-bottom: 30px;
+  }
+
+  input {
+    box-sizing: border-box;
+    width: 100%;
+    padding: 13px;
+    margin: 8px 0;
+    border-radius: 6px;
+    border: 1px solid #64748b;
+    font-size: 16px;
+  }
+
+  button {
+    width: 100%;
+    padding: 14px;
+    margin: 8px 0;
+    border: none;
+    border-radius: 6px;
+    background: #d6b45c;
+    color: #101b32;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+
+  button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+  }
+
+  .secondary {
+    background: #334766;
+    color: white;
+  }
+
+  .panel {
+    margin-top: 22px;
+    padding: 18px;
+    background: #101b32;
+    border-radius: 8px;
+    text-align: left;
+  }
+
+  #status {
+    color: #e5c46b;
+    overflow-wrap: anywhere;
+  }
+
+  #messageDisplay {
+    color: #ffffff;
+    font-size: 19px;
+    font-weight: bold;
+    overflow-wrap: anywhere;
+  }
+
+  .small {
+    color: #94a3b8;
+    font-size: 13px;
+  }
 </style>
 </head>
+
 <body>
 
-<header>
-<h1>IN-SOLV-UNO!</h1>
-<p>The ultimate insolvency quiz challenge</p>
-</header>
+<div class="container">
 
-<main>
-<div class="panel">
-<div class="row">
-<div><strong>Room:</strong> <span id="roomLabel" class="gold">Not connected</span></div>
-<div><strong>Connection:</strong> <span id="connection" class="muted">Connecting...</span></div>
-</div>
-<div id="status" class="status">Connecting to game server...</div>
-</div>
+  <h1>IN-SOLV-UNO!</h1>
+  <div class="subtitle">The ultimate insolvency quiz challenge</div>
 
-<section id="lobby" class="panel">
-<h2>Game lobby</h2>
-<div class="grid">
-<div>
-<h3>Create a new game</h3>
-<p class="small">Create a room and share its code with the other operator.</p>
-<button id="createBtn">CREATE GAME</button>
-</div>
-<div>
-<h3>Join an existing game</h3>
-<input id="joinCode" placeholder="Enter room code">
-<button id="joinBtn" class="secondary">JOIN GAME</button>
-</div>
-</div>
-</section>
+  <h3>Create a new game</h3>
+  <button id="create">CREATE GAME</button>
 
-<section id="game" class="hidden">
+  <hr style="border-color:#475569; margin:25px 0;">
 
-<div class="grid">
-<div class="panel">
-<h3>Current player</h3>
-<div id="currentPlayer" class="big gold">—</div>
-<div id="stageLabel" class="small">Waiting to start</div>
-</div>
-<div class="panel">
-<h3>Question value</h3>
-<div id="questionValue" class="big gold">—</div>
-<div id="questionCategory" class="small">No question selected</div>
-</div>
-</div>
+  <h3>Join an existing game</h3>
+  <input
+    id="code"
+    placeholder="Enter your room code"
+    autocomplete="off"
+  >
+  <button id="join" class="secondary">JOIN GAME</button>
 
-<div class="panel center" id="wheelPanel">
-<h2>The wheel of insolvency fortune</h2>
-<div class="wheel"><span>SPIN!</span></div>
-<p id="wheelMessage" class="muted">Who's next?</p>
-<button id="spinBtn">SPIN THE WHEEL</button>
-</div>
+  <div class="panel">
+    <h3>Connection status</h3>
+    <p id="status">Connecting to Supabase...</p>
+    <p class="small" id="roomInfo"></p>
+  </div>
 
-<div class="panel">
-<div class="row">
-<div>
-<span id="difficultyTag" class="tag">No question</span>
-<span id="modeTag" class="tag">—</span>
-</div>
-<div class="small" id="questionNumber"></div>
-</div>
+  <div id="gameArea" style="display:none;">
 
-<div id="questionText" class="question">Spin the wheel to begin.</div>
+    <div class="panel">
+      <h3>Shared game message</h3>
+      <p id="messageDisplay">Waiting for a message...</p>
+    </div>
 
-<div id="answerArea" class="answer hidden">
-<strong class="gold">Answer</strong>
-<div id="answerText"></div>
-<p id="explanationText" class="small"></p>
-</div>
+    <div class="panel">
+      <h3>Test real-time connection</h3>
+      <input
+        id="message"
+        placeholder="Type a message for the other laptop"
+      >
+      <button id="update">SEND MESSAGE</button>
+    </div>
 
-<div class="actions">
-<button id="revealBtn" class="secondary" disabled>REVEAL ANSWER</button>
-<button id="correctBtn" class="good hidden">CORRECT</button>
-<button id="incorrectBtn" class="danger hidden">INCORRECT</button>
-</div>
-</div>
+  </div>
 
-<div class="panel">
-<h2>Game controls</h2>
-<div id="controlText" class="muted">Spin the wheel to begin.</div>
-<div id="controlActions" class="actions"></div>
 </div>
-
-<div class="grid">
-<div class="panel">
-<h3>Leaderboard</h3>
-<div id="leaderboard"></div>
-</div>
-<div class="panel">
-<h3>Player lifelines</h3>
-<div id="lifelineStatus" class="small">Select a player to see lifelines.</div>
-</div>
-</div>
-
-<div class="panel">
-<h2>Game setup and question bank</h2>
-<p class="small">Both operators can manage the game. Changes are shared with the other laptop.</p>
-
-<div class="grid">
-<div>
-<h3>Add players</h3>
-<input id="newPlayer" placeholder="Player name">
-<button id="addPlayerBtn">ADD PLAYER</button>
-<label>Or paste a list of names, one per line</label>
-<textarea id="playerImport" placeholder="Alex Smith&#10;Sam Jones&#10;Taylor Brown"></textarea>
-<button id="importPlayersBtn" class="secondary">IMPORT PLAYER LIST</button>
-</div>
-
-<div>
-<h3>Import questions (CSV)</h3>
-<p class="small">Columns: Difficulty, Category, Question, Answer, Explanation. The first row should contain these headings.</p>
-<input type="file" id="csvFile" accept=".csv,text/csv">
-<button id="importQuestionsBtn" class="secondary">IMPORT CSV QUESTIONS</button>
-<button id="sampleBtn" class="secondary">DOWNLOAD SAMPLE CSV</button>
-</div>
-</div>
-
-<hr>
-<div class="row">
-<div><strong id="playerCount">0 players</strong></div>
-<div><strong id="questionCount">0 questions</strong></div>
-<div><button id="resetGameBtn" class="danger">RESET GAME SCORES</button></div>
-</div>
-<div id="playerList" class="small"></div>
-</div>
-</section>
-</main>
-
-<footer>IN-SOLV-UNO! · Shared game room · Do not enter client or confidential information</footer>
 
 <script>
-"use strict";
 
-// ----------------------------------------------------
-// SUPABASE SETTINGS
-// ----------------------------------------------------
+// --------------------------------------------------
+// 1. SUPABASE CONNECTION DETAILS
+// --------------------------------------------------
 
 const SUPABASE_URL = "https://codlidxvcomripzmxvqi.supabase.co";
 const SUPABASE_ANON_KEY = "sb_publishable_vXzCyzG8ddNMqfa9mvgi7g_HiZc6tty";
+
+// --------------------------------------------------
+// 2. CREATE SUPABASE CLIENT
+// --------------------------------------------------
 
 const db = window.supabase.createClient(
   SUPABASE_URL,
   SUPABASE_ANON_KEY
 );
 
-const $ = id => document.getElementById(id);
-const makeId = () => Math.random().toString(36).slice(2,10);
+// --------------------------------------------------
+// 3. GAME VARIABLES
+// --------------------------------------------------
 
-// ----------------------------------------------------
-// STARTER QUESTION BANK
-// ----------------------------------------------------
+let sessionId = null;
+let joinCode = null;
+let gameState = {};
+let realtimeChannel = null;
 
-const starterQuestions = [
-{difficulty:"Easy",category:"Insolvency",question:"What does CVA stand for?",answer:"Company Voluntary Arrangement",explanation:"A CVA is a procedure allowing a company to agree a compromise with its creditors."},
-{difficulty:"Easy",category:"Insolvency",question:"What is the name of the office-holder appointed in a compulsory liquidation?",answer:"A liquidator",explanation:"A liquidator is appointed to wind up the company and realise its assets."},
-{difficulty:"Easy",category:"Insolvency",question:"What does IP stand for in the insolvency profession?",answer:"Insolvency Practitioner",explanation:"An insolvency practitioner is authorised to act in relation to formal insolvency procedures."},
-{difficulty:"Medium",category:"Insolvency",question:"What is the statutory minimum period of a company administration?",answer:"There is no fixed statutory minimum period",explanation:"An administration ends in accordance with the statutory mechanisms in the Insolvency Act 1986."},
-{difficulty:"Medium",category:"Insolvency",question:"Which section of the Insolvency Act 1986 contains the wrongful trading provision?",answer:"Section 214",explanation:"Section 214 concerns wrongful trading in insolvent liquidation."},
-{difficulty:"Hard",category:"Insolvency",question:"Which section of the Insolvency Act 1986 deals with transactions at an undervalue?",answer:"Section 238",explanation:"Section 238 concerns transactions at an undervalue entered into by a company."},
-{difficulty:"Hard",category:"Insolvency",question:"Which section of the Insolvency Act 1986 deals with preferences?",answer:"Section 239",explanation:"Section 239 concerns preferences given by a company."},
-{difficulty:"Easy",category:"General Knowledge",question:"What is the capital city of Australia?",answer:"Canberra",explanation:"Canberra is Australia's capital city."},
-{difficulty:"Easy",category:"General Knowledge",question:"How many sides does a hexagon have?",answer:"Six",explanation:"A hexagon is a six-sided polygon."},
-{difficulty:"Medium",category:"General Knowledge",question:"Which element has the chemical symbol Au?",answer:"Gold",explanation:"Au comes from the Latin word aurum."},
-{difficulty:"Medium",category:"General Knowledge",question:"Which planet has the most prominent ring system?",answer:"Saturn",explanation:"Saturn is famous for its extensive ring system."},
-{difficulty:"Hard",category:"General Knowledge",question:"What is the smallest country in the world by area?",answer:"Vatican City",explanation:"Vatican City is an independent city-state within Rome."},
-{difficulty:"Easy",category:"Christmas",question:"In the song, what is given on the first day of Christmas?",answer:"A partridge in a pear tree",explanation:"The traditional carol begins with a partridge in a pear tree."},
-{difficulty:"Easy",category:"Christmas",question:"What colour is the Grinch?",answer:"Green",explanation:"The Dr Seuss character is famously green."},
-{difficulty:"Medium",category:"Christmas",question:"Which country is widely credited with popularising the modern Christmas tree tradition?",answer:"Germany",explanation:"The modern decorated Christmas tree tradition is strongly associated with Germany."},
-{difficulty:"Medium",category:"Christmas",question:"What is the name of the red-nosed reindeer?",answer:"Rudolph",explanation:"Rudolph the Red-Nosed Reindeer became a popular Christmas character."},
-{difficulty:"Hard",category:"Christmas",question:"In which year was the film Home Alone first released?",answer:"1990",explanation:"Home Alone was released in 1990."}
-];
+const $ = (id) => document.getElementById(id);
 
-// ----------------------------------------------------
-// GAME STATE
-// ----------------------------------------------------
+// --------------------------------------------------
+// 4. DISPLAY ERRORS
+// --------------------------------------------------
 
-let sessionId=null;
-let roomCode=null;
-let game=null;
-let channel=null;
-let revealed=false;
-let saving=false;
+function showError(message) {
+  $("status").textContent = "ERROR: " + message;
+  console.error(message);
+}
 
-function defaultGame(){
-return {
-  players:[],
-  questions:starterQuestions.map(q=>({...q,id:makeId()})),
-  stage:"setup",
-  currentPlayerId:null,
-  nominatorId:null,
-  nomineeId:null,
-  stealerId:null,
-  currentQuestion:null,
-  answerMode:null,
-  askedIds:[],
-  questionNo:0,
-  lastMessage:"",
-  lastResult:""
+// --------------------------------------------------
+// 5. CONNECT AND SIGN IN
+// --------------------------------------------------
+
+async function start() {
+
+  try {
+
+    if (
+      SUPABASE_URL.includes("PASTE_") ||
+      SUPABASE_ANON_KEY.includes("PASTE_")
+    ) {
+      throw new Error(
+        "Please enter your Supabase Project URL and publishable key."
+      );
+    }
+
+    const { data, error } =
+      await db.auth.signInAnonymously();
+
+    if (error) throw error;
+
+    $("status").textContent =
+      "Connected successfully. Ready to create or join a game.";
+
+    $("create").disabled = false;
+    $("join").disabled = false;
+
+  } catch (error) {
+
+    showError(error.message);
+
+  }
+
+}
+
+// --------------------------------------------------
+// 6. CREATE GAME
+// --------------------------------------------------
+
+$("create").onclick = async () => {
+
+  $("status").textContent = "Creating game...";
+  $("create").disabled = true;
+
+  try {
+
+    const { data, error } = await db.rpc(
+      "create_game_session",
+      {
+        _initial_state: {
+          testMessage: "Game created successfully!"
+        }
+      }
+    );
+
+    if (error) throw error;
+
+    const result = Array.isArray(data) ? data[0] : data;
+
+    if (!result || !result.session_id || !result.join_code) {
+      throw new Error(
+        "Supabase returned an unexpected result when creating the game."
+      );
+    }
+
+    await openRoom(
+      result.session_id,
+      result.join_code
+    );
+
+  } catch (error) {
+
+    showError(error.message);
+
+  } finally {
+
+    $("create").disabled = false;
+
+  }
+
 };
-}
 
-function newPlayer(name){
-return {
-  id:makeId(),
-  name:name.trim(),
-  score:0,
-  easyStreak:0,
-  lifelines:{
-    moratorium:true,
-    injunction:true,
-    liquidate:true
+// --------------------------------------------------
+// 7. JOIN GAME
+// --------------------------------------------------
+
+$("join").onclick = async () => {
+
+  const code = $("code").value.trim().toUpperCase();
+
+  if (!code) {
+    alert("Please enter the room code.");
+    return;
   }
+
+  $("status").textContent = "Joining game...";
+  $("join").disabled = true;
+
+  try {
+
+    const { data, error } = await db.rpc(
+      "join_game_session",
+      {
+        _join_code: code
+      }
+    );
+
+    if (error) throw error;
+
+    if (!data) {
+      throw new Error("No game session was returned.");
+    }
+
+    await openRoom(data, code);
+
+  } catch (error) {
+
+    showError(error.message);
+
+  } finally {
+
+    $("join").disabled = false;
+
+  }
+
 };
-}
 
-function escapeHtml(s){
-return String(s??"").replace(/[&<>"']/g,c=>({
-  "&":"&amp;",
-  "<":"&lt;",
-  ">":"&gt;",
-  '"':"&quot;",
-  "'":"&#39;"
-}[c]));
-}
+// --------------------------------------------------
+// 8. OPEN GAME ROOM
+// --------------------------------------------------
 
-function say(s){
-$("status").textContent=s;
-}
+async function openRoom(id, code) {
 
-function getPlayer(pid){
-return game.players.find(p=>p.id===pid);
-}
+  sessionId = id;
+  joinCode = code;
 
-function activePlayer(){
-return getPlayer(game.currentPlayerId);
-}
-
-function valueFor(d){
-return d==="Easy"?100:d==="Medium"?250:500;
-}
-
-// ----------------------------------------------------
-// QUESTION SELECTION
-// ----------------------------------------------------
-
-function chooseQuestion(difficulty){
-let pool=game.questions.filter(q=>
-  q.difficulty===difficulty&&!game.askedIds.includes(q.id)
-);
-
-if(!pool.length){
-  pool=game.questions.filter(q=>q.difficulty===difficulty);
-  game.askedIds=[];
-}
-
-if(!pool.length){
-  throw Error("No "+difficulty+" questions available.");
-}
-
-const q=pool[Math.floor(Math.random()*pool.length)];
-game.askedIds.push(q.id);
-game.questionNo++;
-
-return {...q};
-}
-
-function beginQuestion(difficulty,mode){
-game.currentQuestion=chooseQuestion(difficulty);
-game.answerMode=mode;
-game.stage=mode==="steal"?"steal_answer":"answer";
-revealed=false;
-}
-
-// ----------------------------------------------------
-// RENDERING
-// ----------------------------------------------------
-
-function stageName(){
-return ({
-  setup:"Set up players and questions",
-  wheel:"Ready for next player",
-  answer:"Question in play",
-  decision:"Player decision",
-  nomination:"Choose a nominee and difficulty",
-  chooseDifficulty:"Choose your own difficulty",
-  steal:"Choose a player to steal",
-  steal_answer:"Steal attempt in play"
-})[game.stage]||game.stage;
-}
-
-function render(){
-if(!game)return;
-
-$("lobby").classList.add("hidden");
-$("game").classList.remove("hidden");
-
-$("roomLabel").textContent=roomCode||"—";
-$("currentPlayer").textContent=activePlayer()?.name||"—";
-$("stageLabel").textContent=stageName();
-
-const q=game.currentQuestion;
-
-$("questionValue").textContent=q?valueFor(q.difficulty)+" points":"—";
-$("questionCategory").textContent=q?q.category+" · "+q.difficulty:"No question selected";
-
-$("wheelPanel").classList.toggle(
-  "hidden",
-  !["setup","wheel"].includes(game.stage)
-);
-
-$("spinBtn").disabled=
-  !game.players.length||
-  !game.questions.some(q=>q.difficulty==="Easy");
-
-$("wheelMessage").textContent=game.lastMessage||"Who's next?";
-
-$("questionText").textContent=q?q.question:"Spin the wheel to begin.";
-$("difficultyTag").textContent=q?q.difficulty:"No question";
-$("modeTag").textContent=game.answerMode||"—";
-$("questionNumber").textContent=game.questionNo?"Question "+game.questionNo:"";
-
-$("answerArea").classList.toggle("hidden",!revealed||!q);
-$("answerText").textContent=q?.answer||"";
-$("explanationText").textContent=q?.explanation||"";
-
-const answerStage=["answer","steal_answer"].includes(game.stage);
-
-$("revealBtn").disabled=!answerStage||revealed;
-$("correctBtn").classList.toggle("hidden",!answerStage||!revealed);
-$("incorrectBtn").classList.toggle("hidden",!answerStage||!revealed);
-
-renderControls();
-renderLeaderboard();
-renderLifelines();
-renderSetup();
-}
-
-function renderLeaderboard(){
-const sorted=[...game.players].sort((a,b)=>b.score-a.score);
-
-$("leaderboard").innerHTML=sorted.length?
-`<table>
-<thead><tr><th>#</th><th>Player</th><th>Points</th></tr></thead>
-<tbody>
-${sorted.map((p,i)=>`
-<tr>
-<td>${i+1}</td>
-<td>${escapeHtml(p.name)} ${p.id===game.currentPlayerId?"★":""}</td>
-<td class="score">${p.score}</td>
-</tr>`).join("")}
-</tbody>
-</table>`:"No players added yet.";
-}
-
-function renderLifelines(){
-const p=activePlayer();
-
-if(!p){
-  $("lifelineStatus").textContent="No active player.";
-  return;
-}
-
-$("lifelineStatus").innerHTML=`
-<strong>${escapeHtml(p.name)}</strong><br>
-MORATORIUM: ${p.lifelines.moratorium?"Available":"Used"}<br>
-INJUNCTION TO RESTRAIN: ${p.lifelines.injunction?"Available":"Used"}<br>
-LIQUIDATE: ${p.lifelines.liquidate?"Available":"Used"}`;
-}
-
-function renderSetup(){
-$("playerCount").textContent=game.players.length+" players";
-$("questionCount").textContent=game.questions.length+" questions";
-
-$("playerList").innerHTML=game.players.map(p=>
-`<span class="tag">${escapeHtml(p.name)} · ${p.score} pts</span>`
-).join(" ");
-}
-
-function button(label,action,cls=""){
-return `<button data-action="${action}" class="${cls}">${label}</button>`;
-}
-
-// ----------------------------------------------------
-// GAME CONTROLS DISPLAY
-// ----------------------------------------------------
-
-function renderControls(){
-const p=activePlayer();
-let message="";
-let html="";
-
-if(game.stage==="setup"){
-  message="Add players and check your question bank. Then start the game.";
-  html=button("START GAME","start");
-
-}else if(game.stage==="wheel"){
-  message="Spin the wheel to select the next player. They receive an Easy question.";
-
-}else if(game.stage==="answer"){
-  const responder=game.answerMode==="nomination"
-    ?getPlayer(game.nomineeId)
-    :p;
-
-  message=(responder?.name||"Player")+" is answering. Reveal the answer and mark the result.";
-
-  if(responder?.lifelines.moratorium){
-    html+=button("MORATORIUM – REPLACEMENT EASY QUESTION","moratorium","secondary");
-  }
-
-  if(game.answerMode==="nomination"&&p?.lifelines.injunction){
-    html+=button("INJUNCTION TO RESTRAIN","injunction","secondary");
-  }
-
-}else if(game.stage==="decision"){
-  message=(p?.name||"Player")+" has control. Choose what happens next.";
-
-  html=button("PLAY MYSELF","self")+
-       button("NOMINATE ANOTHER PLAYER","nominate","secondary")+
-       button("PASS – RETURN TO WHEEL","pass","secondary");
-
-}else if(game.stage==="chooseDifficulty"){
-  message="Choose the difficulty of your own question.";
-
-  html=["Easy","Medium","Hard"].map(d=>
-    button(
-      d+" · "+valueFor(d)+" points",
-      "difficulty-"+d,
-      d==="Easy"&&p?.easyStreak>=3?"secondary":""
-    )
-  ).join("");
-
-  html+=button("BACK","back","secondary");
-
-}else if(game.stage==="nomination"){
-  message="Choose the opponent and the difficulty of their question.";
-
-  const opts=game.players
-    .filter(x=>x.id!==game.currentPlayerId)
-    .map(x=>`<option value="${x.id}">${escapeHtml(x.name)}</option>`)
-    .join("");
-
-  html=`
-  <div style="width:100%;max-width:420px">
-    <label for="nomineeSelect">Opponent</label>
-    <select id="nomineeSelect">
-      <option value="">Choose opponent</option>
-      ${opts}
-    </select>
-
-    <label for="nomineeDifficulty">Question difficulty</label>
-    <select id="nomineeDifficulty">
-      <option value="Easy">Easy – 100 points</option>
-      <option value="Medium">Medium – 250 points</option>
-      <option value="Hard">Hard – 500 points</option>
-    </select>
-
-    <button data-action="askNominee">ASK NOMINEE</button>
-  </div>`;
-
-  if(p?.lifelines.injunction){
-    html+=button("USE INJUNCTION","injunction","secondary");
-  }
-
-}else if(game.stage==="steal"){
-  message="The nominee was incorrect. The nominator has gained the question points. Another player may attempt the same question using LIQUIDATE.";
-
-  const opts=game.players
-    .filter(x=>x.id!==game.nominatorId&&x.lifelines.liquidate)
-    .map(x=>`<option value="${x.id}">${escapeHtml(x.name)}</option>`)
-    .join("");
-
-  html=`
-  <div style="width:100%;max-width:420px">
-    <label for="stealerSelect">Choose a player with LIQUIDATE available</label>
-    <select id="stealerSelect">
-      <option value="">Choose player</option>
-      ${opts}
-    </select>
-    <button data-action="startSteal" ${opts?"":"disabled"}>ATTEMPT STEAL</button>
-  </div>`;
-
-  html+=button("NO STEAL – CONTINUE","noSteal","secondary");
-}
-
-$("controlText").textContent=message;
-$("controlActions").innerHTML=html;
-}
-
-// ----------------------------------------------------
-// SHARED SUPABASE STATE
-// ----------------------------------------------------
-
-async function save(){
-if(!sessionId)return;
-
-try{
-  const {error}=await db
+  const { data, error } = await db
     .from("game_sessions")
-    .update({state:game})
-    .eq("id",sessionId);
+    .select("*")
+    .eq("id", sessionId)
+    .single();
 
-  if(error)throw error;
+  if (error) throw error;
 
-  say("Game saved · live updates enabled");
+  gameState = data.state || {};
 
-}catch(e){
-  say("Save error: "+e.message);
+  $("roomInfo").textContent =
+    "Room code: " + joinCode;
+
+  $("gameArea").style.display = "block";
+
+  renderMessage();
+
+  $("status").textContent =
+    "Game connected. Waiting for updates.";
+
+  // Subscribe to changes made by the other laptop.
+
+  if (realtimeChannel) {
+    await db.removeChannel(realtimeChannel);
+  }
+
+  realtimeChannel = db
+    .channel("game-room-" + sessionId)
+    .on(
+      "postgres_changes",
+      {
+        event: "UPDATE",
+        schema: "public",
+        table: "game_sessions",
+        filter: "id=eq." + sessionId
+      },
+      (payload) => {
+
+        gameState = payload.new.state || {};
+
+        renderMessage();
+
+        $("status").textContent =
+          "Connected. Live game update received.";
+
+      }
+    )
+    .subscribe((status) => {
+
+      if (status === "SUBSCRIBED") {
+        $("status").textContent =
+          "Connected. Real-time updates active.";
+      }
+
+      if (status === "CHANNEL_ERROR") {
+        $("status").textContent =
+          "Realtime connection error. Check Supabase Realtime settings.";
+      }
+
+    });
+
 }
 
-render(
+// --------------------------------------------------
+// 9. DISPLAY SHARED MESSAGE
+// --------------------------------------------------
+
+function renderMessage() {
+
+  $("messageDisplay").textContent =
+    gameState.testMessage || "No message yet.";
+
+}
+
+// --------------------------------------------------
+// 10. SEND MESSAGE TO OTHER LAPTOP
+// --------------------------------------------------
+
+$("update").onclick = async () => {
+
+  if (!sessionId) {
+    alert("Create or join a game first.");
+    return;
+  }
+
+  const message =
+    $("message").value.trim() ||
+    "IN-SOLV-UNO is working!";
+
+  $("status").textContent = "Sending message...";
+
+  const updatedState = {
+    ...gameState,
+    testMessage: message
+  };
+
+  try {
+
+    const { error } = await db
+      .from("game_sessions")
+      .update({
+        state: updatedState
+      })
+      .eq("id", sessionId);
+
+    if (error) throw error;
+
+    gameState = updatedState;
+    renderMessage();
+
+    $("status").textContent =
+      "Message sent successfully.";
+
+    $("message").value = "";
+
+  } catch (error) {
+
+    showError(error.message);
+
+  }
+
+};
+
+// --------------------------------------------------
+// 11. START APPLICATION
+// --------------------------------------------------
+
+$("create").disabled = true;
+$("join").disabled = true;
+
+start();
+
+</script>
+
+</body>
+</html>
