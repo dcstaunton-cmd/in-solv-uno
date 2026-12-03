@@ -12,7 +12,7 @@
 <div class="panel"><h2>Players and questions</h2><div class="grid"><div><h3>Add players</h3><input id="newPlayer" placeholder="Player name"><button id="addPlayerBtn">ADD PLAYER</button><label>Or paste names one per line</label><textarea id="playerImport"></textarea><button id="importPlayersBtn" class="secondary">IMPORT PLAYERS</button></div><div><h3>Import questions (CSV)</h3><p class="small">Columns: Difficulty, Category, Question, Answer, Explanation. Save Excel as CSV UTF-8.</p><input type="file" id="csvFile" accept=".csv"><button id="importQuestionsBtn" class="secondary">IMPORT CSV</button><button id="sampleBtn" class="secondary">DOWNLOAD SAMPLE CSV</button></div></div><hr><div class="row"><b id="playerCount">0 players</b><b id="questionCount">0 questions</b><button id="resetBtn" class="danger">RESET SCORES & LIFELINES</button></div><div id="playerList" class="small"></div></div></section></main><footer>IN-SOLV-UNO! · Shared game room · Do not enter client or confidential information</footer>
 <script>
 "use strict";
-const SUPABASE_URL="https:/"+"codlidxvcomripzmxvqi.supabase.co";
+const SUPABASE_URL="https://"+"codlidxvcomripzmxvqi.supabase.co";
 const SUPABASE_ANON_KEY="sb_publishable_vXzCyzG8ddNMqfa9mvgi7g_HiZc6tty";
 const $=x=>document.getElementById(x), uid=()=>Math.random().toString(36).slice(2,10);
 let db=null,sessionId=null,roomCode=null,game=null,channel=null,revealed=false,queue=Promise.resolve();
